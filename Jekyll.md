@@ -100,7 +100,7 @@ You have 3 options for installing plugins:
 2. In your _config.yml file, add a new array with the key gems and the values of the gem names of the plugins you’d like to use. An example:
 ` gems: [jekyll-test-plugin, jekyll-jsonify, jekyll-assets]`
  `# This will require each of these gems automatically.   `
-3.Add the relevant plugins to a Bundler group in your Gemfile. An example:
+3. Add the relevant plugins to a Bundler group in your Gemfile. An example:
 ` group :jekyll_plugins do`
    `gem "my-jekyll-plugin"`
  `end`
