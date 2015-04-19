@@ -28,7 +28,7 @@ _layouts/default.html
 
 ## The Jekyll executable  
 
-The command-line parameters, the defaults and the `_config.yml` (through `Jekyll::configuration` method) are used to create an `options` hash and then a new site is instantiated:
+Based on this [doc](https://github.com/jekyll/jekyll/wiki/How-Jekyll-works). The command-line parameters, the defaults and the `_config.yml` (through `Jekyll::configuration` method) are used to create an `options` hash and then a new site is instantiated:
         
 ```ruby
 # Create the Site  
