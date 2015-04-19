@@ -106,3 +106,6 @@ There are a lot of of beautiful plugin from many contributors listed on the plug
 * [Debbugs](https://gist.github.com/andrewshadura/2218470): Allows _posting links_ to Debian BTS easily.
 
 * [Jekyll Suggested Tweet](https://github.com/rob-murray/jekyll-twitter-plugin) by David Ensinger: A Liquid tag for Jekyll that allows for the embedding of suggested tweets via Twitter’s Web Intents API. _Content is fetched_ from the [Twitter API](https://dev.twitter.com/home) e.g: `{% twitter oembed status_url *options %}`
+
+* [Delicious Plugin](https://github.com/christianhellsten/jekyll-plugins) by Christian Hellsten: Fetches and renders bookmarks from delicious.com e.g: `{% delicious username:x tag:design count:15 ttl:3600 %}`.The pluin package also has a plugin that is used for fetching and rendering RSS and Atom feeds e.g: `{% rssfeed url:https://github.com/cz8s.atom count:15 ttl:3600 %}`
+
