@@ -107,7 +107,7 @@ You have 3 options for installing plugins:
 
 ## The Jekyll Plugins  
 
-There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered having a similar purpose with our target.  
+There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered having a similar purpose with [our target](https://github.com/hyipworld/hyipworld.github.io/tree/master/_plugins).  
 
 * [Jekyll remote-include](http://www.northfieldx.co.uk/remote-include/): It’s like {% include file.html %} but instead of grabbing files from your includes directory it gets the file from a _remote URL_ e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
