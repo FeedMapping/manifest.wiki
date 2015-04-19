@@ -90,5 +90,5 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 ## The Jekyll Plugins    
 
-* [remote-include](http://www.northfieldx.co.uk/remote-include/): Includes files using remote URLs. It’s like {% include file.html %} but instead of grabbing files from your _includes directory it gets the file from a remote URL with this code: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
+* [remote-include](http://www.northfieldx.co.uk/remote-include/): Includes files using remote URLs. It’s like {% include file.html %} but instead of grabbing files from your _includes directory it gets the file from a remote URL by code: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
