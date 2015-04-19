@@ -104,8 +104,8 @@ You have 3 options for installing plugins:
 ` group :jekyll_plugins do`
    `gem "my-jekyll-plugin"`
  `end`
- _plugins, _config.yml and Gemfile can be used simultaneously
-You may use any of the aforementioned plugin options simultaneously in the same site if you so choose. Use of one does not restrict the use of the others.
+
+ `_plugins`, `_config.yml` and `Gemfile` can be used simultaneously You may use any of the aforementioned plugin options simultaneously in the same site if you so choose. Use of one does not restrict the use of the others.
 
 ## The Jekyll Plugins  
 
