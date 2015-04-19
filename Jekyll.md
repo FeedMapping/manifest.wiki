@@ -92,4 +92,6 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 * [remote-include](http://www.northfieldx.co.uk/remote-include/): Includes files using remote URLs. It’s like {% include file.html %} but instead of grabbing files from your _includes directory it gets the file from a remote URL e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
-* [webmention_io.rb](https://github.com/aarongustafson/jekyll-webmention_io) by Aaron Gustafson: A plugin to enable webmention integration using Webmention.io. Includes an optional JavaScript for updating webmentions automatically between publishes and, if available, in realtime using WebSockets: `{% webmention_count YOUR_URL %}`
+* [webmention_io.rb](https://github.com/aarongustafson/jekyll-webmention_io) by Aaron Gustafson: A plugin to enable webmention integration using Webmention.io. Includes an optional JavaScript for updating webmentions automatically between publishes and, if available, in realtime using WebSockets: `{% webmention_count YOUR_URL %}`    
+
+* [Jekyll Image Encode](https://github.com/GSI/jekyll_image_encode) by GSI: Tag that renders base64 codes of images fetched from the web: `<img src="{% base64 http://example.org/image.png %}" />`
