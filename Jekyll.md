@@ -97,7 +97,7 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered having a similar purpose with our target.  
 
-* [Jekyll remote-include](http://www.northfieldx.co.uk/remote-include/): Includes files using remote URLs. It’s like {% include file.html %} but instead of grabbing files from your _includes directory it gets the file from a _remote URL_ e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
+* [Jekyll remote-include](http://www.northfieldx.co.uk/remote-include/): It’s like {% include file.html %} but instead of grabbing files from your includes directory it gets the file from a _remote URL_ e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
 * [Jekyll Delicious Plugin](https://github.com/christianhellsten/jekyll-plugins) by Christian Hellsten: Fetches and renders bookmarks from delicious.com e.g: `{% delicious username:x tag:design count:15 ttl:3600 %}`.The package has also a plugin that is used for fetching and rendering RSS and Atom feeds e.g: `{% rssfeed url:https://github.com/cz8s.atom count:15 ttl:3600 %}`
 
