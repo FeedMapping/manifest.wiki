@@ -2,7 +2,7 @@
 
 
 _config.yml    
-```ruby
+```yml
 encoding: utf-8
 pygments: false
 ```
