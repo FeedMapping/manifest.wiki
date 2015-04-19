@@ -101,7 +101,8 @@ You have 3 options for installing plugins:
 3. Add the relevant plugins to a Bundler group in your Gemfile. An example:
 ` group :jekyll_plugins do`
    `gem "my-jekyll-plugin"`
- `end`    
+ `end`   
+ 
 `_plugins`, `_config.yml` and `Gemfile` can be used simultaneously You may use any of the aforementioned plugin options simultaneously in the same site if you so choose. Use of one does not restrict the use of the others.
 
 ## The Jekyll Plugins  
