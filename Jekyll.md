@@ -7,7 +7,6 @@ encoding: utf-8
 pygments: false
 ```
 
-
 index.html    
 ```ruby
 ---
@@ -17,7 +16,7 @@ title: HYIP World
 ```
 
 _layouts/default.html    
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
     <head>
