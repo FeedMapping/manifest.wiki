@@ -1,5 +1,7 @@
 ## The Concept  
 
+The concept of our project is to make our page could be stand as a dynamic page using data driven.  We see that this is possible using Jekyll that available behind the Github pages.   
+
 [Jekyll](https://github.com/jekyll/jekyll) is a simple, blog aware, static site generator (documented [*here*](https://github.com/jekyll/jekyll/wiki) & [*here*](http://jekyllrb.com/docs/home/)). Jekyll is an open source program, written in Ruby by Tom Preston-Werner, GitHub's co-founder.      
 
 In brief the basic concept as explained the [*author page*](http://tom.preston-werner.com/2008/11/17/blogging-like-a-hacker.html) could be interpreted from existence of the following files.
@@ -27,6 +29,9 @@ title: HYIP World
         <title>{{ page.title }}</title>
         .....
 ```
+
+So in the case above we shall be able to define `{{ page.title }}` in this case change the text of 'HYIP World' remotely.
+
 
 ## The Jekyll executable  
 
