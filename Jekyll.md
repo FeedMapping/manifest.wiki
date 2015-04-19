@@ -83,4 +83,4 @@ end
 + cleanup: All pages, posts and static_files are stored in a `Set` and everything else (unused files, empty directories) is deleted.
 + write: call the `write` method of each post, page and static_file, copying them to the destination folder.
 
-This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [[Plugins]] page, you only need to implement the correct methods and all is well.
+This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods and all is well.
