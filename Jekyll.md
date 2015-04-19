@@ -1,6 +1,8 @@
 ## The Concept  
 
-[Jekyll](https://github.com/jekyll/jekyll) is a simple, blog aware, static site generator (documented [*here*](https://github.com/jekyll/jekyll/wiki) & [*here*](http://jekyllrb.com/docs/home/)).
+[Jekyll](https://github.com/jekyll/jekyll) is a simple, blog aware, static site generator (documented [*here*](https://github.com/jekyll/jekyll/wiki) & [*here*](http://jekyllrb.com/docs/home/)).    
+
+In brief the basic concept as explained the [author page](http://tom.preston-werner.com/2008/11/17/blogging-like-a-hacker.html) could be interpreted from existence of the following files.
 
 
 `_config.yml`    
