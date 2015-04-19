@@ -94,8 +94,8 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 You have 3 options for installing plugins:
 
-1. In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be loaded before Jekyll generates your site.
-2. In your _config.yml file, add a new array with the key gems and the values of the gem names of the plugins you’d like to use. An example:
+1. In your site source root, make a `_plugins` directory. Place your plugins here. Any file ending in `*.rb` inside this directory will be loaded before Jekyll generates your site.
+2. In your `_config.yml` file, add a new array with the key gems and the values of the gem names of the plugins you’d like to use. An example:
 ` gems: [jekyll-test-plugin, jekyll-jsonify, jekyll-assets]`
  `# This will require each of these gems automatically.   `
 3. Add the relevant plugins to a Bundler group in your Gemfile. An example:
