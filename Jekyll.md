@@ -95,3 +95,7 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 * [webmention_io.rb](https://github.com/aarongustafson/jekyll-webmention_io) by Aaron Gustafson: A plugin to enable webmention integration using Webmention.io. Includes an optional JavaScript for updating webmentions automatically between publishes and, if available, in realtime using WebSockets: `{% webmention_count YOUR_URL %}`    
 
 * [Jekyll Image Encode](https://github.com/GSI/jekyll_image_encode) by GSI: Tag that renders base64 codes of images fetched from the web: `<img src="{% base64 http://example.org/image.png %}" />`
+
+* [Debbugs](https://gist.github.com/andrewshadura/2218470): Allows posting links to Debian BTS easily.
+
+* [Jekyll Suggested Tweet](https://github.com/rob-murray/jekyll-twitter-plugin) by David Ensinger: A Liquid tag for Jekyll that allows for the embedding of suggested tweets via Twitter’s Web Intents API. Content is fetched from the [Twitter API](https://dev.twitter.com/home) e.g: `{% twitter oembed status_url *options %}`
