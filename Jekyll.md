@@ -92,8 +92,6 @@ end
 
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods.
 
-Installing a pluginPermalink
-
 You have 3 options for installing plugins:
 
 1. In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be loaded before Jekyll generates your site.
@@ -103,7 +101,7 @@ You have 3 options for installing plugins:
 3. Add the relevant plugins to a Bundler group in your Gemfile. An example:
 ` group :jekyll_plugins do`
    `gem "my-jekyll-plugin"`
- `end`
+ `end`    
 
  `_plugins`, `_config.yml` and `Gemfile` can be used simultaneously You may use any of the aforementioned plugin options simultaneously in the same site if you so choose. Use of one does not restrict the use of the others.
 
