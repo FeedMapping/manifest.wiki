@@ -93,7 +93,9 @@ end
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods and all is well.
 
 
-## The Jekyll Plugins    
+## The Jekyll Plugins  
+
+There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered match with our purpose.  
 
 * [remote-include](http://www.northfieldx.co.uk/remote-include/): Includes files using remote URLs. It’s like {% include file.html %} but instead of grabbing files from your _includes directory it gets the file from a _remote URL_ e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
