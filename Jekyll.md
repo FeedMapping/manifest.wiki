@@ -110,3 +110,63 @@ There are a lot of of beautiful plugin from many contributors listed on the plug
 * [Jekyll Debbugs](https://gist.github.com/andrewshadura/2218470): Allows _posting links_ to Debian BTS easily.
 
 At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com/snrbrnjna/422a4b7e017192c284b3): Plugin to manage _http basic auth_ for jekyll generated pages and directories. The plugin creates user-, group- and .htaccess files for the http basic auth stuff to work properly. The `.htaccess` files are merged into the other jekyll generated pages. This is possible by using [jekyll_auth.rb](https://github.com/benbalter/jekyll-auth) a simple way to use Github Oauth to serve a protected jekyll site to your GitHub organization
+
+
+h1. Jekyll Plugins
+
+To install the plugins simply put them in a folder named _plugins in your project directory.
+
+h2. Delicious
+
+This Jekyll plugin is used for fetching and rendering bookmarks from delicious.com.
+
+h3. Usage
+
+This will fetch the last 15 bookmarks tagged with 'design' from account 'x' and cache them for 3600 seconds:
+
+<pre><code>
+<ul class="delicious-links">
+  {% delicious username:x tag:design count:15 ttl:3600 %}
+  <li><a href="{{ item.link }}" title="{{ item.description }}" rel="external">{{ item.title }}</a></li>
+  {% enddelicious %}
+</ul>
+</code></pre>
+
+h4. Parameters
+
+|Name|Description|Example|
+|username|delicious username|jebus|
+|tag|delicious tag(s), separated by +|design, or design+tosite to fetch bookmarks tagged both design and tosite.|
+|count|Number of boomkarks to fetch|15|
+|ttl|The number of seconds the feed is cached|3600 caches the feed for one hour. Leave empty to always fetch feed.|
+
+h2. Author
+
+"Christian Hellsten":http://christianhellsten.com ("Aktagon Ltd.":http://aktagon.com)
+
+h2. RSS/Atom Feed
+
+This Jekyll plugin is used for fetching and rendering RSS and Atom feeds.
+
+h3. Usage
+
+This will fetch the last 15 entries and cache them for 3600 seconds:
+
+<pre><code>
+  {% rssfeed url:https://github.com/cz8s.atom count:15 ttl:3600 %}
+    {{ item.link }}
+    {{ item.day }}
+    {{ item.description }} 
+  {% endstatusnet %}
+</code></pre>
+
+h4. Parameters
+
+|Name|Description|Example|
+|url|Feed URL |https://github.com/cz8s.atom|
+|count|Number of entries to show |15|
+|ttl|The number of seconds the feed is cached 3600 caches the feed for one hour. Leave empty to always fetch feed.|3600|
+
+h2. Author
+
+"Christoph":http://www.kluenter.de
