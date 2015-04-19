@@ -1,0 +1,1 @@
+[Jekyll](https://github.com/jekyll/jekyll) is a simple, blog aware, static site generator (documented [*here*](http://jekyllrb.com/docs/home/)).
