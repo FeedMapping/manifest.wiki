@@ -99,12 +99,12 @@ There are a lot of of beautiful plugin from many contributors listed on the plug
 
 * [remote-include](http://www.northfieldx.co.uk/remote-include/): Includes files using remote URLs. It’s like {% include file.html %} but instead of grabbing files from your _includes directory it gets the file from a _remote URL_ e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
-* [webmention_io.rb](https://github.com/aarongustafson/jekyll-webmention_io) by Aaron Gustafson: A plugin to enable webmention integration using Webmention.io. Includes an optional JavaScript for updating webmentions automatically between publishes and, if available, in realtime _using WebSockets_: `{% webmention_count YOUR_URL %}` 
-   
-* [Jekyll Suggested Tweet](https://github.com/rob-murray/jekyll-twitter-plugin) by David Ensinger: A Liquid tag for Jekyll that allows for the embedding of suggested tweets via Twitter’s Web Intents API. _Content is fetched_ from the [Twitter API](https://dev.twitter.com/home) e.g: `{% twitter oembed status_url *options %}`
-
 * [Delicious Plugin](https://github.com/christianhellsten/jekyll-plugins) by Christian Hellsten: Fetches and renders bookmarks from delicious.com e.g: `{% delicious username:x tag:design count:15 ttl:3600 %}`.The package has also a plugin that is used for fetching and rendering RSS and Atom feeds e.g: `{% rssfeed url:https://github.com/cz8s.atom count:15 ttl:3600 %}`
 
+* [Jekyll Suggested Tweet](https://github.com/rob-murray/jekyll-twitter-plugin) by David Ensinger: A Liquid tag for Jekyll that allows for the embedding of suggested tweets via Twitter’s Web Intents API. _Content is fetched_ from the [Twitter API](https://dev.twitter.com/home) e.g: `{% twitter oembed status_url *options %}`
+
+* [webmention_io.rb](https://github.com/aarongustafson/jekyll-webmention_io) by Aaron Gustafson: A plugin to enable webmention integration using Webmention.io. Includes an optional JavaScript for updating webmentions automatically between publishes and, if available, in realtime _using WebSockets_: `{% webmention_count YOUR_URL %}` 
+   
 * [Jekyll Image Encode](https://github.com/GSI/jekyll_image_encode) by GSI: Tag that renders base64 codes of images _fetched from the web_: `<img src="{% base64 http://example.org/image.png %}" />`
 
 * [Debbugs](https://gist.github.com/andrewshadura/2218470): Allows _posting links_ to Debian BTS easily.
