@@ -30,7 +30,7 @@ title: HYIP World
         .....
 ```
 
-So in the case above we shall be able to define `{{ page.title }}` in this case change the text of 'HYIP World' remotely.
+So in the case above we shall be able to define `{{ page.title }}` from the text of 'HYIP World' to any desired title remotely.
 
 
 ## The Jekyll executable  
