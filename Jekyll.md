@@ -109,6 +109,5 @@ There are a lot of of beautiful plugin from many contributors listed on the plug
 
 * [Delicious Plugin](https://github.com/christianhellsten/jekyll-plugins) by Christian Hellsten: Fetches and renders bookmarks from delicious.com e.g: `{% delicious username:x tag:design count:15 ttl:3600 %}`.The package has also a plugin that is used for fetching and rendering RSS and Atom feeds e.g: `{% rssfeed url:https://github.com/cz8s.atom count:15 ttl:3600 %}`
 
-At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com/snrbrnjna/422a4b7e017192c284b3): Plugin to manage http basic auth for jekyll generated pages and directories. The plugin creates user-, group- and .htaccess files for the http basic auth stuff to work properly. The .htaccess files are merged into the other jekyll generated pages.
-
+At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com/snrbrnjna/422a4b7e017192c284b3): Plugin to manage http basic auth for jekyll generated pages and directories. The plugin creates user-, group- and .htaccess files for the http basic auth stuff to work properly. The `.htaccess` files are merged into the other jekyll generated pages. This is possible by using [jekyll_auth.rb](https://github.com/benbalter/jekyll-auth) a simple way to use Github Oauth to serve a protected jekyll site to your GitHub organization
 
