@@ -265,3 +265,9 @@ $pageUrl = "https://uploads.github.com/repos/" . $this->owner . '/' . $this->rep
         $response = $this->curl_post($url, $options);
 ```
 Note: Ref is [*here*](http://stackoverflow.com/questions/22523750/upload-asset-to-github-with-php)
+
+##Conclusion
+Having discussed in detail what we could do with GitHub page, we could come to conclusion as below:
+* Making page dynamic can be done by updating jekyll parameters (in index.html or _layout/default.html).
+* Updating trough a custom plugins is impossible since GitHub pages --safe
+* Remote update can only be done via GitHub API.
