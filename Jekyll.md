@@ -30,7 +30,7 @@ title: HYIP World
         .....
 ```
 
-So in the case above we shall be able to define `{{ page.title }}` from the text of 'HYIP World' to any desired title remotely.
+So in the case above we shall be able to change `{{ page.title }}` from the string of 'HYIP World' to any desired title remotely. That would make our page stand as dynamic. So let discuss every aspect to get it work.
 
 
 ## The Jekyll executable  
