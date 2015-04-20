@@ -92,6 +92,8 @@ end
 
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods.
 
+## The Jekyll Plugins  
+
 ![Plugins at Github](http://hyipworld.github.io/images/github/doc/plugins.png)
 
 You have 3 options for installing plugins:
@@ -105,9 +107,7 @@ You have 3 options for installing plugins:
    `gem "my-jekyll-plugin"`
  `end`   
  
-`_plugins`, `_config.yml` and `Gemfile` can be used simultaneously You may use any of the aforementioned plugin options simultaneously in the same site if you so choose. Use of one does not restrict the use of the others.
-
-## The Jekyll Plugins  
+`_plugins`, `_config.yml` and `Gemfile` can be used simultaneously You may use any of the aforementioned plugin options simultaneously in the same site if you so choose. Use of one does not restrict the use of the others.     
 
 There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered having a similar purpose with our target. Some of them are copied to our [_plugins directory](https://github.com/hyipworld/hyipworld.github.io/tree/master/_plugins).  
 
