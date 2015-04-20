@@ -271,3 +271,5 @@ Having discussed in detail what we could do with GitHub page, we could come to c
 * Making page dynamic can be done by updating jekyll parameters in `index.html` or `_layout/default.html`.
 * Updating jekyll parameters trough a custom jekyll plugins is impossible since GitHub pages is generated using `--safe `option.
 * Remote update on jekyll parameters can only be done via `GitHub API`.
+
+[*What next..*](https://github.com/hyipworld/hyipworld.github.io/wiki/Site-Audit)
