@@ -144,7 +144,7 @@ For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL sh
 
 `$ curl -i -u username -d '{"scopes":["public_repo"]}' https://api.github.com/authorizations`
 
-####By python:
+####On python:
 
 `def http = new HTTPBuilder('https://api.github.com')`
 `def response = http.get(path: '/users/qmetric',`
