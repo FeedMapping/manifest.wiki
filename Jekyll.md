@@ -1,6 +1,6 @@
 ## The Concept  
 
-The concept of our project is to make our page could be stand as a dynamic page using data driven.  We see that this is possible using Jekyll that available behind the Github pages.   
+We have started to ported our site template on Github. The main concept of our project is to make our page could be stand as a dynamic page using data driven. We see that this is possible using Jekyll that available engine behind the [Github Pages](https://pages.github.com/).   
 
 [Jekyll](https://github.com/jekyll/jekyll) is a simple, blog aware, static site generator (documented [*here*](https://github.com/jekyll/jekyll/wiki) & [*here*](http://jekyllrb.com/docs/home/)). Jekyll is an open source program, written in Ruby by Tom Preston-Werner, GitHub's co-founder.      
 
