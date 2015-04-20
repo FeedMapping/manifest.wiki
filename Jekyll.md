@@ -149,7 +149,7 @@ $ curl -i -u username -d '{"scopes":["public_repo"]}' \
 ```python
 def http = new HTTPBuilder("https://api.github.com")
     def response = http.get(path: "/users/qmetric",
-                      `headers: [(USER_AGENT): "Apache HTTPClient"])
+                      headers: [(USER_AGENT): "Apache HTTPClient"])
 ```
 
 Note: GitHub denies access if the User-Agent header is missing.
