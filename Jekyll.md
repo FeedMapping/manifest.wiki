@@ -145,6 +145,10 @@ For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL sh
 $ curl -i -u username -d '{"scopes":["public_repo"]}' \
     https://api.github.com/authorizations
 ```
+Create File (see [*here*](http://stackoverflow.com/questions/22312545/github-api-to-create-a-file))
+```bash
+curl -i -X PUT -H 'Authorization: <token>' -d '{"path": "test4.txt", "message": "Initial Commit", "committer": {"name": "<name>", "email": "<email>"}, "content": "bXkgbmV3IGZpbGUgY29udGVudHM=", "branch": "master"}' https://api.github.com/repos/InViN-test/test_repo1/contents/test4.txt
+```
 ####On python:
 ```python
 def http = new HTTPBuilder("https://api.github.com")
