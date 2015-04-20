@@ -221,7 +221,7 @@ private function curl_post(UriInterface $url, array $options = array())
         CURLOPT_FRESH_CONNECT => 1,
         CURLOPT_FORBID_REUSE => 1,
         CURLOPT_TIMEOUT => 4,
-        CURLOPT_POSTFIELDS => $url->getQuery(),
+        CURLOPT_POSTFIELDS => file_get_contents("file.zip"),
     );
 
     // Initiate CURL
@@ -251,6 +251,7 @@ $pageUrl = "https://uploads.github.com/repos/" . $this->owner . '/' . $this->rep
             'Content-Type: ' . $header,
             'Accept: application/vnd.github.manifold-preview',
             'Authorization: token TOKEN',
+            'Content-Type: application/zip',
         );
 
         $options = array(
