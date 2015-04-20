@@ -186,7 +186,7 @@ RestClient.put \
 Note: Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)
 
 ####On php
-Get data:
+**Get data**:
 ```php
 $ch = curl_init();
 curl_setopt($ch,CURLOPT_USERAGENT,'Content-type: application/json');
@@ -202,7 +202,7 @@ var_dump($json['full_name']);
 ```
 Note: Ref is [*here*](http://stackoverflow.com/questions/26958269/how-to-retreive-only-one-string-from-a-curl-response)    
 
-Upload File:
+**Upload File**:
 ```php
 /** 
  * Send a POST request using cURL
