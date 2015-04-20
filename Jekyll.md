@@ -145,7 +145,7 @@ For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL sh
 $ curl -i -u username -d '{"scopes":["public_repo"]}' \
     https://api.github.com/authorizations
 ```
-Create File (see [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file))
+Create File 
 ```bash
 curl -X PUT -H 'Authorization: token <TOKEN>' \
 -d '{"path": "test.txt", "message": "Test Commit", \
@@ -153,6 +153,7 @@ curl -X PUT -H 'Authorization: token <TOKEN>' \
 "content": "bXkgbmV3IGZpbGUgY29udGVudHM="}' \
 https://api.github.com/repos/vernalkick/kevinclark/contents/test.txt
 ```
+(see [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file))
 
 ####On python:
 ```python
@@ -164,7 +165,6 @@ def http = new HTTPBuilder("https://api.github.com")
 Note: GitHub denies access if the User-Agent header is missing.
 
 ####On ruby    
-(Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)):
 ```ruby
 require 'rest_client'
 
@@ -178,5 +178,9 @@ params = {
   :content => "bXkgbmV3IGZpbGUgY29udGVudHM=",
   :access_token => <TOKEN>
 }
-RestClient.put "https://api.github.com/repos/vernalkick/kevinclark/contents/test.txt", :params => JSON.generate(params)
+
+RestClient.put \
+"https://api.github.com/repos/vernalkick/kevinclark/contents/test.txt", \
+:params => JSON.generate(params)
 ```
+(Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)):
