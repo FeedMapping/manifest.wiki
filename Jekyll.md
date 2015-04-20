@@ -134,6 +134,8 @@ The Github APi is documented [*here*](https://developer.github.com/v3/). By defa
 
 All API access is over HTTPS, and accessed from the `api.github.com` domain (or through `yourdomain.com/api/v3/` for enterprise). All data is sent and received as JSON. 
 
+###On the command line
+
 Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
 `$ curl -i "https://api.github.com/repos/vmg/redcarpet/issues?state=closed"`
@@ -142,3 +144,10 @@ For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL sh
 
 `$ curl -i -u username -d '{"scopes":["public_repo"]}' https://api.github.com/authorizations`
 
+###By python:
+
+`def http = new HTTPBuilder('https://api.github.com')`
+`def response = http.get(path: '/users/qmetric',`
+                        `headers: [(USER_AGENT): "Apache HTTPClient"])`
+
+Note: GitHub denies access if the User-Agent header is missing.
