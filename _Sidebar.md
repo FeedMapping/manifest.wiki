@@ -1,4 +1,5 @@
 {{{{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Test response
+    Alice->Bob: Authentication Request
+    note right of Bob: Bob thinks about it
+    Bob->Alice: Authentication Response
 }}}}}}
