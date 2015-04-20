@@ -153,7 +153,7 @@ curl -X PUT -H 'Authorization: token <TOKEN>' \
 "content": "bXkgbmV3IGZpbGUgY29udGVudHM="}' \
 https://api.github.com/repos/vernalkick/kevinclark/contents/test.txt
 ```
-(see [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file))
+Note: Reference see [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)
 
 ####On python:
 ```python
@@ -183,4 +183,4 @@ RestClient.put \
 "https://api.github.com/repos/vernalkick/kevinclark/contents/test.txt", \
 :params => JSON.generate(params)
 ```
-(Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)):
+Note: Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)
