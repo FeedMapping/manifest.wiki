@@ -163,7 +163,8 @@ def http = new HTTPBuilder("https://api.github.com")
 
 Note: GitHub denies access if the User-Agent header is missing.
 
-####On ruby (see [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)):
+####On ruby    
+(Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)):
 ```ruby
 require 'rest_client'
 
