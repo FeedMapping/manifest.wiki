@@ -234,12 +234,10 @@ private function curl_post(UriInterface $url, array $options = array())
     if(!$result = curl_exec($ch)) 
     {
         $this->log(curl_error($ch), Project::MSG_ERR);
-
         return curl_error($ch);
     }
 
     curl_close($ch);
-
     return $result;
 }
 
