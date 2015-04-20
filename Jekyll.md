@@ -184,3 +184,19 @@ RestClient.put \
 :params => JSON.generate(params)
 ```
 Note: Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)
+
+####On php
+```php
+$ch = curl_init();
+curl_setopt($ch,CURLOPT_USERAGENT,'Content-type: application/json');
+curl_setopt($ch, CURLOPT_URL, 'https://api.github.com/repos/ruby/ruby');
+curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
+$data = curl_exec($ch);
+curl_close($ch);
+
+$json = json_decode($data, true);
+var_dump($json['name']);
+var_dump($json['full_name']);
+```
+Note: Ref is [*here*](http://stackoverflow.com/questions/26958269/how-to-retreive-only-one-string-from-a-curl-response)
