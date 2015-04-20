@@ -186,6 +186,7 @@ RestClient.put \
 Note: Ref is [*here*](http://stackoverflow.com/questions/27454841/use-github-api-with-rest-client-to-create-a-file)
 
 ####On php
+Get data:
 ```php
 $ch = curl_init();
 curl_setopt($ch,CURLOPT_USERAGENT,'Content-type: application/json');
@@ -199,4 +200,69 @@ $json = json_decode($data, true);
 var_dump($json['name']);
 var_dump($json['full_name']);
 ```
-Note: Ref is [*here*](http://stackoverflow.com/questions/26958269/how-to-retreive-only-one-string-from-a-curl-response)
+Note: Ref is [*here*](http://stackoverflow.com/questions/26958269/how-to-retreive-only-one-string-from-a-curl-response)    
+
+Upload File:
+```php
+/** 
+ * Send a POST request using cURL
+ *
+ * @param   UriInterface   $url      The url and request containing the post information
+ * @param   array          $options  Extra options for cURL. This can also override the defaults
+ *
+ * @return  string The response of the object
+ */
+private function curl_post(UriInterface $url, array $options = array())
+{
+    $this->log('Attempting to upload file with URL ' . $url->toString(), Project::MSG_INFO);
+    $defaults = array(
+        CURLOPT_POST => 1,
+        CURLOPT_HEADER => 1,
+        CURLOPT_FRESH_CONNECT => 1,
+        CURLOPT_FORBID_REUSE => 1,
+        CURLOPT_TIMEOUT => 4,
+        CURLOPT_POSTFIELDS => $url->getQuery(),
+    );
+
+    // Initiate CURL
+    $ch = curl_init($url->toString());
+
+    // Create the full params
+    $params = array_merge($options, $defaults);
+    curl_setopt_array($ch, $params);
+
+    if(!$result = curl_exec($ch)) 
+    {
+        $this->log(curl_error($ch), Project::MSG_ERR);
+
+        return curl_error($ch);
+    }
+
+    curl_close($ch);
+
+    return $result;
+}
+
+$pageUrl = "https://uploads.github.com/repos/" . $this->owner . '/' . $this->repo . "/releases/" . $this->version . "/assets?name=";
+
+        $fullUrl = $pageUrl . $filename;
+
+        $headers = array(
+            'Content-Type: ' . $header,
+            'Accept: application/vnd.github.manifold-preview',
+            'Authorization: token TOKEN',
+        );
+
+        $options = array(
+            CURLOPT_SSL_VERIFYPEER => false, // Despite SSL is 100% supported to suppress the Error 60 currently thrown
+            CURLOPT_HTTPHEADER => $headers,
+            CURLOPT_BINARYTRANSFER => 1 // --data-binary
+        );
+
+        // Create the Uri object
+        $url = new Uri($fullUrl);
+
+        $url->setQuery(array('file' => "@$filename"));
+        $response = $this->curl_post($url, $options);
+```
+Note: Ref is [*here*](http://stackoverflow.com/questions/22523750/upload-asset-to-github-with-php)
