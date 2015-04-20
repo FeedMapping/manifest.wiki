@@ -1,1 +1,4 @@
-[[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]]
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
