@@ -92,6 +92,8 @@ end
 
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods.
 
+![Plugins at Github](http://hyipworld.github.io/images/github/doc/plugins.png)
+
 You have 3 options for installing plugins:
 
 1. In your site source root, make a `_plugins` directory. Place your plugins here. Any file ending in `*.rb` inside this directory will be loaded before Jekyll generates your site.
@@ -107,7 +109,7 @@ You have 3 options for installing plugins:
 
 ## The Jekyll Plugins  
 
-There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered having a similar purpose with our target. Some of them are installed in our [_plugins directory](https://github.com/hyipworld/hyipworld.github.io/tree/master/_plugins).  
+There are a lot of of beautiful plugin from many contributors listed on the plugin page above. To achieve our concept the following type of plugins are considered having a similar purpose with our target. Some of them are copied to our [_plugins directory](https://github.com/hyipworld/hyipworld.github.io/tree/master/_plugins).  
 
 * [Jekyll remote-include](http://www.northfieldx.co.uk/remote-include/): It’s like {% include file.html %} but instead of grabbing files from your includes directory it gets the file from a _remote URL_ e.g.: `{% remote_include http://static.2inspire.co.uk/img/vector.svg %}`
 
