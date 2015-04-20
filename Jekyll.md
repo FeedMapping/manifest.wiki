@@ -269,7 +269,7 @@ Note: Ref is [*here*](http://stackoverflow.com/questions/22523750/upload-asset-t
 ##Conclusion
 Having discussed in detail what we could do with GitHub page, we could come to conclusion as below:
 * Making page dynamic can be done by updating jekyll parameters contained in html pages e.g. `index.html` or `_layout/default.html`. 
-* Internal updating actually can be done trough a custom plugins of jeckyll but we have to drop it since GitHub pages is generated using `--safe `option.
-* Our method to do the remote update might only be possible via `GitHub API` to the html pages that carrying on the jekyll parameters .
+* Dynamic updating actually can be done _internally_ trough a custom plugins of jeckyll but we have to drop it since GitHub pages is generated using `--safe `option.
+* Our method to do the update might only be possible remotely via _GitHub API_ to the html pages that carrying on the jekyll parameters .
 
 [*What next..*](https://github.com/hyipworld/hyipworld.github.io/wiki/Site-Audit)
