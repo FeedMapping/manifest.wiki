@@ -1,1 +1,1 @@
-[[https://github.com/hyip|home]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]]
+[[home|https://github.com/hyip]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]]
