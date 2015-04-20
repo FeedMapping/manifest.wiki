@@ -145,11 +145,10 @@ For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL sh
 `$ curl -i -u username -d '{"scopes":["public_repo"]}' https://api.github.com/authorizations`
 
 ####On python:
-
-`    
+```python
 def http = new HTTPBuilder("https://api.github.com")
     def response = http.get(path: "/users/qmetric",
                       `headers: [(USER_AGENT): "Apache HTTPClient"])
-`
+```
 
 Note: GitHub denies access if the User-Agent header is missing.
