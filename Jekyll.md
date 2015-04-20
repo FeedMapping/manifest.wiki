@@ -142,7 +142,8 @@ $ curl -i "https://api.github.com/repos/vmg/redcarpet/issues?state=closed"
 ```
 For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/json’:
 ```bash
-$ curl -i -u username -d '{"scopes":["public_repo"]}' https://api.github.com/authorizations
+$ curl -i -u username -d '{"scopes":["public_repo"]}' \
+    https://api.github.com/authorizations
 ```
 ####On python:
 ```python
