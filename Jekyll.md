@@ -128,9 +128,17 @@ At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com
 
 ## GitHub API
 
-All API access is over HTTPS, and accessed from the `api.github.com` domain (or through `yourdomain.com/api/v3/` for enterprise). All data is sent and received as JSON. By default, all requests receive the v3 version of the API. We need to explicitly request this version via the Accept header.
+By default, all requests receive the v3 version of the API. We need to explicitly request this version via the Accept header.
 
 `Accept: application/vnd.github.v3+json`
 
+All API access is over HTTPS, and accessed from the `api.github.com` domain (or through `yourdomain.com/api/v3/` for enterprise). All data is sent and received as JSON. 
 
+Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
+
+`$ curl -i "https://api.github.com/repos/vmg/redcarpet/issues?state=closed"`
+
+For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/json’:
+
+`$ curl -i -u username -d '{"scopes":["public_repo"]}' https://api.github.com/authorizations`
 
