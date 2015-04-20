@@ -1,1 +1,1 @@
-Custom Footer
+[[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]] - [[Link|Page Title]]
