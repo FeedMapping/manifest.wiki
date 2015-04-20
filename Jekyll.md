@@ -128,7 +128,7 @@ At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com
 
 ## GitHub API
 
-By default, all requests receive the v3 version of the API. We need to explicitly request this version via the Accept header.
+The Github APi is documented [*here*](https://developer.github.com/v3/). By default, all requests receive the v3 version of the API. We need to explicitly request this version via the Accept header.
 
 `Accept: application/vnd.github.v3+json`
 
