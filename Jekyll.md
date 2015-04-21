@@ -268,7 +268,7 @@ Note: Ref is [*here*](http://stackoverflow.com/questions/22523750/upload-asset-t
 
 ##Conclusion
 Having discussed in detail what we could do with [GitHub Pages](https://pages.github.com/), we came to the conclusion as mentioned below:
-* Using  [jekyll](http://en.wikipedia.org/wiki/Jekyll_%28software%29) that is running behind the Github Pages we can set our pages as dynamic by updating the parameters called [*front-matter*](https://help.github.com/articles/using-jekyll-with-pages/#frontmatter-is-required) contained in html pages e.g. `index.html` or `_layout/default.html`. 
+* Using  [jekyll](http://en.wikipedia.org/wiki/Jekyll_%28software%29), the engine behind GitHub Pages, we can set our pages as dynamic by updating the parameters called [*front-matter*](https://help.github.com/articles/using-jekyll-with-pages/#frontmatter-is-required) contained in html pages e.g. `index.html` or `_layout/default.html`. 
 * Dynamic updating actually can be done _internally_ trough a custom of [jekyll plugins](http://jekyllrb.com/docs/plugins/) but we have to drop it since GitHub pages is generated using `--safe `option.
 * Our method to do the update might only be possible via [*GitHub API*](https://developer.github.com/v3/) by remotely access to the html pages that carrying on the [*front-matter*](https://help.github.com/articles/using-jekyll-with-pages/#frontmatter-is-required).
 
