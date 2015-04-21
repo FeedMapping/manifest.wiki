@@ -136,7 +136,7 @@ All [*API access*](https://github.com/settings/applications) is over HTTPS, and 
 
 ####On the command line
 
-Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
+Many [*API methods*](https://developer.github.com/guides/getting-started/) take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 ```bash
 $ curl -i "https://api.github.com/repos/vmg/redcarpet/issues?state=closed"
 ```
