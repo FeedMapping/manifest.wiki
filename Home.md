@@ -16,4 +16,4 @@ With one and other reason we have setup this repository under an _Organization_ 
 
 ***
 
-[*What next..*](https://github.com/hyipworld/hyipworld.github.io/wiki/Jekyll)
+[[What next..|Jekyll]]
