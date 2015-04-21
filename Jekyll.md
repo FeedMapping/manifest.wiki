@@ -33,7 +33,7 @@ title: HYIP World
 So in the case above we shall be able to change `{{ page.title }}` from the string of 'HYIP World' to any desired title remotely. That would make our page stand as dynamic. So let discuss every aspect to get it work.
 
 
-# The Jekyll executable  
+## The Jekyll executable  
 
 Based on this [*documentation*](https://github.com/jekyll/jekyll/wiki/How-Jekyll-works). The command-line parameters, the defaults and the `_config.yml` (through `Jekyll::configuration` method) are used to create an `options` hash and then a new site is instantiated:
         
