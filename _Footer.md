@@ -1,1 +1,1 @@
-[hyip] - [*info*] - [hyipworld] - [[Home]] - [[Jekyll]] - [[Site Audit]] - [[Reserved]] - [[Reserved]]
+[hyip](https://github.com/hyip) - [*info*] - [hyipworld] - [[Home]] - [[Jekyll]] - [[Site Audit]] - [[Reserved]] - [[Reserved]]
