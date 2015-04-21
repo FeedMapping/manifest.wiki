@@ -57,7 +57,7 @@ end
 
 The site is built through a call to `site.process`, the main method in the `Jekyll::Site` class. Finally, it runs the local server if `--server` was specified.
 
-# The actual processing
+## The actual processing
 
 The `site.process` call is responsible for doing all the work necessary to turn the files in the site's source into a site. In `lib/jekyll/site.rb`:
 
@@ -92,7 +92,7 @@ end
 
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods.
 
-# The Jekyll Plugins  
+## The Jekyll Plugins  
 
 ![Plugins at Github](http://hyipworld.github.io/images/github/doc/plugins.png)
 
