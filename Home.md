@@ -5,7 +5,7 @@ _GitHub_ is a web-based Git repository hosting service, which offers all of the 
 
 By porting the template on a repository then we have an option to publihs it as [*GitHub Pages*](https://help.github.com/articles/what-are-github-pages/). _GitHub Pages_ are public webpages hosted and published through our site. You can create and publish _GitHub Pages_ online using the Automatic Page Generator. 
 
-There are two basic types of _GitHub Pages_: User/Organization Pages and Project Pages. They are nearly identical, but there are a few important differences between them. User & Organization Pages live in a special repository dedicated to _GitHub Pages_ files. In order to publish it online you will need to name this repository with the account name, e.g. [hyipworld/hyipworld.github.io](https://github.com/hyipworld/hyipworld.github.io).
+There are two basic types of _GitHub Pages_: User/Organization Pages and Project Pages. They are nearly identical, but there are a few important differences between them. User & Organization Pages live in a special repository dedicated to _GitHub Pages_ files. In order to publish it online you will need to name this repository with the account name, e.g. [*hyipworld/hyipworld.github.io*](https://github.com/hyipworld/hyipworld.github.io).
 
 User Pages can be built by any user account with a verified email address. They can also use deploy keys to automate the process.
 
