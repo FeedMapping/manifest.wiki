@@ -12,6 +12,6 @@ User Pages can be built by any user account with a verified email address. They 
 Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for sensitive transactions, like sending passwords or credit card numbers. Note that Pages are always publicly accessible when published, even if their repository is private.
 
 #Our Repo
-With one and other reason we have setup this repository under an Organization called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
+With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
  
 [*What next..*](https://github.com/hyipworld/hyipworld.github.io/wiki/Jekyll)
