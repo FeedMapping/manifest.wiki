@@ -132,7 +132,7 @@ The Github APi is documented [*here*](https://developer.github.com/v3/). By defa
 
 `Accept: application/vnd.github.v3+json`
 
-All API access is over HTTPS, and accessed from the `api.github.com` domain (or through `yourdomain.com/api/v3/` for enterprise). All data is sent and received as JSON. 
+All [*API access*](https://github.com/settings/applications) is over HTTPS, and accessed from the `api.github.com` domain (or through `yourdomain.com/api/v3/` for enterprise). All data is sent and received as JSON. 
 
 ####On the command line
 
