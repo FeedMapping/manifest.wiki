@@ -1,4 +1,4 @@
-## The Concept  
+# The Concept  
 
 We have started to ported our site template on Github. The main concept of our project is to make our page could be stand as a dynamic page using data driven. We see that this is possible using [Jekyll](https://github.com/jekyll/jekyll) that available as an engine behind the [Github Pages](https://pages.github.com/).   
 
@@ -33,7 +33,7 @@ title: HYIP World
 So in the case above we shall be able to change `{{ page.title }}` from the string of 'HYIP World' to any desired title remotely. That would make our page stand as dynamic. So let discuss every aspect to get it work.
 
 
-## The Jekyll executable  
+# The Jekyll executable  
 
 Based on this [*documentation*](https://github.com/jekyll/jekyll/wiki/How-Jekyll-works). The command-line parameters, the defaults and the `_config.yml` (through `Jekyll::configuration` method) are used to create an `options` hash and then a new site is instantiated:
         
@@ -57,7 +57,7 @@ end
 
 The site is built through a call to `site.process`, the main method in the `Jekyll::Site` class. Finally, it runs the local server if `--server` was specified.
 
-## The actual processing
+# The actual processing
 
 The `site.process` call is responsible for doing all the work necessary to turn the files in the site's source into a site. In `lib/jekyll/site.rb`:
 
@@ -92,7 +92,7 @@ end
 
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [Plugins](http://jekyllrb.com/docs/plugins/) page, you only need to implement the correct methods.
 
-## The Jekyll Plugins  
+# The Jekyll Plugins  
 
 ![Plugins at Github](http://hyipworld.github.io/images/github/doc/plugins.png)
 
@@ -126,7 +126,7 @@ There are a lot of of beautiful plugin from many contributors listed on the plug
 At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com/snrbrnjna/422a4b7e017192c284b3): Plugin to manage _http basic auth_ for jekyll generated pages and directories. The plugin creates user-, group- and .htaccess files for the http basic auth stuff to work properly. The `.htaccess` files are merged into the other jekyll generated pages. This is possible by using [jekyll_auth.rb](https://github.com/benbalter/jekyll-auth) a simple way to use Github Oauth to serve a protected jekyll site to your GitHub organization.
 
 
-## GitHub API
+# GitHub API
 
 The Github APi is documented [*here*](https://developer.github.com/v3/). By default, all requests receive the v3 version of the API. We need to explicitly request this version via the Accept header.
 
