@@ -272,4 +272,6 @@ Having discussed in detail what we could do with [*jekyll*](http://en.wikipedia.
 * Dynamic updating actually can be made _internally_ trough a custom of [jekyll plugins](http://jekyllrb.com/docs/plugins/) but we have to drop it since GitHub pages is generated using `--safe `option.
 * An updating might only be possible via a remote access using [*GitHub API*](https://developer.github.com/v3/) to the html pages that carrying on the *front-matter*.
 
+***
+
 [*What next..*](https://github.com/hyipworld/hyipworld.github.io/wiki/Site-Audit)
