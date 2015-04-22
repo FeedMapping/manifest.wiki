@@ -1,1 +1,1 @@
-![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)
+[![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)
