@@ -15,5 +15,6 @@ Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for 
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
 ***
+
+[[What Next..|Jekyll]]    
 {{align|right|'''Hello world!'''}}
-[[What Next..|Jekyll]]
