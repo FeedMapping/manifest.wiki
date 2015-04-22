@@ -1,11 +1,11 @@
 [hyip](https://github.com/hyip) - [**info**](https://github.com/hyip/info) - [*Hyip World*](https://github.com/hyipworld/hyipworld.github.io) - [[Home]] - [[Jekyll]] - [[Site Audit]] - [[Reserved4]] - [[Reserved5]] - [*Hyip Info*](https://github.com/hyip/info/wiki) - [**info**](https://github.com/hyip/info) - [hyip](https://github.com/hyip)
 
-
+***
 ## License
 
-Just like MathJax, this documentation is license under Apache License, Version 2.0.
+This documentation is license under Apache License, Version 2.0.
 
-> Copyright (c) 2009-2013 The MathJax Consortium
+> Copyright (c) 2009-2013 The HYIP Project
 > 
 > Licensed under the Apache License, Version 2.0 (the "License");
 > you may not use this file except in compliance with the License.
