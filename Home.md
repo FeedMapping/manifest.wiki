@@ -17,4 +17,3 @@ With one and other reason we have setup this repository under an _Organization_ 
 ***
 
 [[What Next..|Jekyll]]    
-[[align|right|'''Hello world!''']]
