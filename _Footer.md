@@ -1,4 +1,3 @@
-***
 [hyip](https://github.com/hyip) - [**info**](https://github.com/hyip/info) - [*Hyip World*](https://github.com/hyipworld/hyipworld.github.io) - [[Home]] - [[Jekyll]] - [[Site Audit]] - [[Reserved4]] - [[Reserved5]] - [*Hyip Info*](https://github.com/hyip/info/wiki) - [**info**](https://github.com/hyip/info) - [hyip](https://github.com/hyip)
 ***
 ## License
