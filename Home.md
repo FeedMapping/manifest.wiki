@@ -15,24 +15,5 @@ Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for 
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
 ***
-## License
-
-This documentation is license under Apache License, Version 2.0.
-
-> Copyright (c) 2009-2013 The HYIP Project
-> 
-> Licensed under the Apache License, Version 2.0 (the "License");
-> you may not use this file except in compliance with the License.
-> You may obtain a copy of the License at
-> 
->  http://www.apache.org/licenses/LICENSE-2.0
-> 
-> Unless required by applicable law or agreed to in writing, software
-> distributed under the License is distributed on an "AS IS" BASIS,
-> WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-> See the License for the specific language governing permissions and
-> limitations under the License.
-
-***
 
 [[What Next..|Jekyll]]    
