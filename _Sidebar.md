@@ -1,5 +1,1 @@
-{{{{{{ blue-modern
-    Alice->Bob: Authentication Request
-    note right of Bob: Bob thinks about it
-    Bob->Alice: Authentication Response
-}}}}}}
+![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)
