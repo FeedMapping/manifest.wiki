@@ -4,7 +4,7 @@
 
 This documentation is license under Apache License, Version 2.0.
 
-> Copyright (c) 2009-2013 The HYIP Project
+> Copyright (c) 2014-2015 The HYIP Project
 > 
 > Licensed under the Apache License, Version 2.0 (the "License");
 > you may not use this file except in compliance with the License.
