@@ -17,7 +17,7 @@ With one and other reason we have setup this repository under an _Organization_ 
 ***
 ## License
 
-Just like MathJax, this documentation is license under Apache License, Version 2.0.
+This documentation is license under Apache License, Version 2.0.
 
 > Copyright (c) 2009-2013 The HYIP Project
 > 
