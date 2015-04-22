@@ -16,4 +16,4 @@ With one and other reason we have setup this repository under an _Organization_ 
 
 ***
 
-[[What Next..t..|Jekyll]]
+[[What Next..|Jekyll]]
