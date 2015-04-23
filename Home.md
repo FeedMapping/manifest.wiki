@@ -12,7 +12,7 @@
   </thead>
   <tbody>
     <tr>
-    <td span=7>Tet
+    <td colspan="7">Tet
     </td>
     </tr>
   </tbody>
