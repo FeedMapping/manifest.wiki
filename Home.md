@@ -10,6 +10,10 @@
       <th>[[Down :arrow_double_down:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
     </tr>
   </thead>
+  <tbody>
+    <tr>
+    </tr>
+  </tbody>
 </table>
 ---
 Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki) We have started to ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
