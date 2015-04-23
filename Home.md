@@ -12,11 +12,7 @@
   </thead>
   <tbody>
     <tr>
-    <td colspan="7">Tet
-    </td>
-    </tr>
-  </tbody>
-</table>
+    <td colspan="7">
 
 Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki) We have started to ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
 
@@ -33,6 +29,10 @@ Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for 
 
 #Our Repo
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
+    </td>
+    </tr>
+  </tbody>
+</table>
 
 ***
 
