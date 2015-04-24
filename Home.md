@@ -1,8 +1,8 @@
 <table>
   <thead>
     <tr>
-      <th>[[:arrow_double_up: Up|https://github.com/hyipworld/hyipworld.github.io]]</th>
-      <th>[[:arrow_backward: Prev|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved1]]</th>
+      <th>[[:arrow_double_up: Up|https://github.com/hyip/info]]</th>
+      <th>[[:arrow_backward: Prev|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>:rewind: Home</th>
       <th>[[:repeat: Refresh|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved2]]</th>
       <th>[[Next :arrow_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
