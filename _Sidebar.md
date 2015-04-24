@@ -1,4 +1,4 @@
-You are browsing:
+You are browsing the wiki of:
 [![HYIP World](https://avatars2.githubusercontent.com/u/11951714?v=3&s=200)](https://github.com/hyip)
 
 Managed under:
