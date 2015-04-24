@@ -12,8 +12,7 @@
   </thead>
 </table>
 
-Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki)   
-We have started to ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
+Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki). We have started to ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
 
 #GitHub Pages
 _GitHub_ is a web-based Git repository hosting service, which offers all of the distributed revision control and source code management (SCM) functionality of Git as well as adding its own features.
