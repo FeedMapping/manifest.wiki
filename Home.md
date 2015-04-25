@@ -5,7 +5,7 @@
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>:rewind: Home</th>
       <th>:arrow_backward: Prev</th>
-      <th>[[Refresh|https://github.com/hyip/info/wiki/Home]]</th>
+      <th>[[Refresh|https://github.com/hyipworld/hyipworld.github.io/wiki]]</th>
       <th>[[Next :arrow_forward:|https://github.com/hyip/info/wiki/Writing]]</th>
       <th>[[Last :fast_forward:|https://github.com/hyip/info/wiki/Reserved5]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info]]</th>
