@@ -12,12 +12,10 @@ We are **the Organization** under:
 
 ### Contents
 * [[Introduction]]
-* [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
-* [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
-* [Event-System](%5BDEVELOPER%5D-Event-System)
-* [Data Storage Engine](%5BDEVELOPER%5D-Data-Storage-Engine)
-* [Use Core Classes](%5BDEVELOPER%5D-Use-Core-Classes)
-* [Plugins](%5BDEVELOPER%5D-Plugins)
+* [[Jekyll]]
+* [[Reserved]]
+* [[Reserved]]
+* [[Reserved]]
 
 ### Library
 * [Installation](%5BHOW-TO%5D-Installation)
