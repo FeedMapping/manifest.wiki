@@ -1,8 +1,6 @@
-[hyip](https://github.com/hyip) - [**info**](https://github.com/hyip/info) - [*Hyip World*](https://github.com/hyipworld/hyipworld.github.io) - [[Home]] - [[Jekyll]] - [[Site Audit]] - [[Reserved4]] - [[Reserved5]] - [*Hyip Info*](https://github.com/hyip/info/wiki) - [**info**](https://github.com/hyip/info) - [hyip](https://github.com/hyip)
-***
 ## License
 
-This documentation is license under Apache License, Version 2.0.
+This documentation is licensed under Apache License, Version 2.0.
 
 > Copyright (c) 2014-2015 The HYIP Project
 > 
