@@ -11,7 +11,7 @@ We are **the Organization** under:
 * [Document Repository](https://github.com/hyipworld/hyipworld.github.io/wiki)
 
 ### Contents
-* [Introduction](%5BDEVELOPER%5D-Introduction)
+* [[Introduction]]
 * [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
 * [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
 * [Event-System](%5BDEVELOPER%5D-Event-System)
