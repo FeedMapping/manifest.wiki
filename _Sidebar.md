@@ -6,7 +6,7 @@ You are here :point_down:
 [![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/bramp/js-sequence-diagrams)    
 
 ## Navigation
-* [Home](https://github.com/PhileCMS/Phile/wiki)
+* [HYIP Project](https://github.com/hyip)
 
 ### Developer
 * [Introduction](%5BDEVELOPER%5D-Introduction)
