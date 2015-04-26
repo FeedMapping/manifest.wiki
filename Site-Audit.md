@@ -1,17 +1,18 @@
 <table>
   <thead>
     <tr>
-      <th>[[:arrow_double_up: Up|https://github.com/hyipworld/hyipworld.github.io]]</th>
-      <th>[[:rewind: Home|https://github.com/hyipworld/hyipworld.github.io/wiki/Home]]</th>
-      <th>[[:arrow_backward: Prev|https://github.com/hyipworld/hyipworld.github.io/wiki/Jekyll]]</th>
-      <th>[[:repeat: Refresh|https://github.com/hyipworld/hyipworld.github.io/wiki/Site-Audit]]</th>
-      <th>[[Next :arrow_forward:|https://github.com/hyipworld/hyipworld.github.io/wiki/Reserved4]]</th>
-      <th>[[Last :fast_forward:|https://github.com/hyipworld/hyipworld.github.io/wiki/Reserved5]]</th>
-      <th>[[Down :arrow_double_down:|https://github.com/hyip/info/wiki]]</th>
+      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
+      <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
+      <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
+      <th>[[:arrow_backward:|Jekyll]] [[Prev|Jekyll]]<</th>
+      <th>[[:repeat:|Site Audit]] [[Reload|Site Audit]]</th>
+      <th>[[Next|Reserved4]] [[:arrow_forward:|Reserved4]]</th>
+      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
   </thead>
 </table>
-
 #Site audit
 
 1. Research your keywords
@@ -21,5 +22,18 @@
 5. Estimate your progress
 
 ***
-
-[[What Next..|Reserved4]]
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
+      <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
+      <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
+      <th>[[:arrow_backward:|Jekyll]] [[Prev|Jekyll]]<</th>
+      <th>[[:repeat:|Site Audit]] [[Reload|Site Audit]]</th>
+      <th>[[Next|Reserved4]] [[:arrow_forward:|Reserved4]]</th>
+      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
+    </tr>
+  </thead>
+</table>
