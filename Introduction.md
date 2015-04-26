@@ -1,7 +1,7 @@
 <table>
   <thead>
     <tr>
-      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki]]</th>
+      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>:rewind: Intro</th>
       <th>:arrow_backward: Prev</th>
