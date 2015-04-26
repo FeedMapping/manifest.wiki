@@ -1,3 +1,18 @@
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/hyipworld/hyipworld.github.io/wiki/Home]]</th>
+      <th>[[:arrow_up_small:|https://github.com/hyip/info/wiki]]</th>
+      <th>[[:rewind:|https://github.com/hyip/rating]] [[Init|https://github.com/hyip/rating]]</th>
+      <th>[[:arrow_backward:|https://github.com/hyipmonitor/hyipmonitor.github.io]] [[Repo|https://github.com/hyipmonitor/hyipmonitor.github.io]]</th>
+      <th>[[:repeat:|Home]] [[Reload|Home]]</th>
+      <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
+      <th>[[Last|Reserved3]] [[:fast_forward:|Reserved3]]</th>
+      <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipscript/hyipscript.github.io/wiki/Home]]</th>
+    </tr>
+  </thead>
+</table>
 ## Organization
 You are browsing **our wiki**:    
 [![HYIP World](https://avatars2.githubusercontent.com/u/11951714?v=3&s=200)](https://github.com/hyipworld)    
