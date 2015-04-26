@@ -8,9 +8,10 @@ We are **the Organization** under:
 * [Project Info](https://github.com/hyip/info)
 * [Our Organization](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
+* [Document Repository](https://github.com/hyipworld/hyipworld.github.io/wiki)
 
 ### Contents
-* [Introduction](%5Bhyipworld%5D-Introduction)
+* [Introduction](%5BDEVELOPER%5D-Introduction)
 * [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
 * [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
 * [Event-System](%5BDEVELOPER%5D-Event-System)
