@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 You are browsing **our wiki**:    
 [![HYIP World](https://avatars2.githubusercontent.com/u/11951714?v=3&s=200)](https://github.com/hyipworld)    
 We are **the Organization** under:    
@@ -9,7 +9,7 @@ We are **the Organization** under:
 * [Our Organization](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
 
-### Developer
+### HYIP WORLD
 * [Introduction](%5BDEVELOPER%5D-Introduction)
 * [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
 * [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
@@ -18,13 +18,13 @@ We are **the Organization** under:
 * [Use Core Classes](%5BDEVELOPER%5D-Use-Core-Classes)
 * [Plugins](%5BDEVELOPER%5D-Plugins)
 
-### How-To
+### Library
 * [Installation](%5BHOW-TO%5D-Installation)
 * [How-To Blog](%5BHOW-TO%5D-How-To-Blog)
 * [Pagination](%5BHOW-TO%5D-Pagination)
 * [Using Nginx](%5BHOW-TO%5D-Using-Nginx-with-Phile)
 
-### Community
+### Our Team
 * [Sites using Phile](%5BCOMMUNITY%5D-Sites-using-Phile)
 * [Plugins](%5BCOMMUNITY%5D-Plugins)
 * [Themes](%5BCOMMUNITY%5D-Themes)
