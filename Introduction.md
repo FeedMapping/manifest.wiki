@@ -9,7 +9,7 @@
       <th>[[Next :arrow_forward:|https://github.com/hyip/info/wiki/Writing]]</th>
       <th>[[Last :fast_forward:|https://github.com/hyip/info/wiki/Reserved5]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info]]</th>
-      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
   </thead>
 </table>
