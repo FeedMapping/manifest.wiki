@@ -25,7 +25,7 @@ We are **the Organization** under:
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
-* [Community](%5BCOMMUNITY%5D-Plugins)
+* [Community](https://github.com/orgs/hyipworld/teams)
 * [Update](%5BCOMMUNITY%5D-Themes)
 
 ###Mapping
