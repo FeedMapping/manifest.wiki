@@ -25,7 +25,7 @@ We are **the Organization** under:
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
-* [Plugins](%5BCOMMUNITY%5D-Plugins)
+* [Community](%5BCOMMUNITY%5D-Plugins)
 * [Update](%5BCOMMUNITY%5D-Themes)
 
 ###Mapping
