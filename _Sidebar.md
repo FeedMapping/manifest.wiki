@@ -8,7 +8,7 @@ You are here :point_down:
 [![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/bramp/js-sequence-diagrams)    
 
 ## Navigation
-* [Project Home](https://github.com/hyip)
+* [Home](https://github.com/hyip)
 * [Project Info](https://github.com/hyip/info)
 * [Our Organization](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
