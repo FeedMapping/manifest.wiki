@@ -30,5 +30,5 @@ We are **the Organization** under:
 * [Themes](%5BCOMMUNITY%5D-Themes)
 
 ###Mapping
-You are here :point_down:         
+You are currently here :point_down:         
 [![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/bramp/js-sequence-diagrams)    
