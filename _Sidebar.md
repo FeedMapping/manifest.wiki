@@ -3,10 +3,6 @@ You are browsing **our wiki**:
 [![HYIP World](https://avatars2.githubusercontent.com/u/11951714?v=3&s=200)](https://github.com/hyipworld)    
 We are **the Organization** under:    
 [![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)    
-##Mapping
-You are here :point_down:         
-[![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/bramp/js-sequence-diagrams)    
-
 ## Navigation
 * [Home](https://github.com/hyip)
 * [Project Info](https://github.com/hyip/info)
@@ -32,3 +28,7 @@ You are here :point_down:
 * [Sites using Phile](%5BCOMMUNITY%5D-Sites-using-Phile)
 * [Plugins](%5BCOMMUNITY%5D-Plugins)
 * [Themes](%5BCOMMUNITY%5D-Themes)
+
+###Mapping
+You are here :point_down:         
+[![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/bramp/js-sequence-diagrams)    
