@@ -18,10 +18,10 @@ We are **the Organization** under:
 * [[Reserved5]]
 
 ### Library
-* [Installation](%5BHOW-TO%5D-Installation)
-* [How-To Blog](%5BHOW-TO%5D-How-To-Blog)
-* [Pagination](%5BHOW-TO%5D-Pagination)
-* [Using Nginx](%5BHOW-TO%5D-Using-Nginx-with-Phile)
+* [Forked Application List](%5BHOW-TO%5D-Installation)
+* [External Sources](%5BHOW-TO%5D-How-To-Blog)
+* [Online Test](%5BHOW-TO%5D-Pagination)
+* [Update](%5BHOW-TO%5D-Using-Nginx-with-Phile)
 
 ### Our Team
 * [Sites using Phile](%5BCOMMUNITY%5D-Sites-using-Phile)
