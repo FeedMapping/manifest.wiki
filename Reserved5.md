@@ -1,19 +1,20 @@
 <table>
   <thead>
     <tr>
-      <th>[[:arrow_double_up: Up|https://github.com/hyipworld/hyipworld.github.io]]</th>
-      <th>[[:rewind: Home|https://github.com/hyipworld/hyipworld.github.io/wiki/Home]]</th>
-      <th>[[:arrow_backward: Prev|https://github.com/hyipworld/hyipworld.github.io/wiki/Reserved4]]</th>
-      <th>[[:repeat: Refresh|https://github.com/hyipworld/hyipworld.github.io/wiki/Reserved5]]</th>
+      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
+      <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
+      <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
+      <th>[[:arrow_backward:|Reserved4]] [[Prev|Reserved4]]<</th>
+      <th>[[:repeat:|Reserved5]] [[Reload|Reserved5]]</th>
+      <th>Next :arrow_forward:</th>
       <th>Last :fast_forward:</th>
-      <th>[[Next :arrow_forward:|https://github.com/hyip/info/wiki]]</th>
-      <th>[[Down :arrow_double_down:|https://github.com/hyip/info/wiki]]</th>
+      <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
   </thead>
 </table>
 
-
-
+Reserved 5
 
 ***
 
