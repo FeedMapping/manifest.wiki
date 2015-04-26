@@ -9,6 +9,7 @@ You are here :point_down:
 
 ## Navigation
 * [Project Home](https://github.com/hyip)
+* [Project Info](https://github.com/hyip/info)
 * [Our Organization](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
 
