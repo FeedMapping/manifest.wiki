@@ -9,7 +9,7 @@ We are **the Organization** under:
 * [Our Organization](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
 
-### HYIP WORLD
+### Contents
 * [Introduction](%5BDEVELOPER%5D-Introduction)
 * [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
 * [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
