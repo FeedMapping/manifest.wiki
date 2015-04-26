@@ -24,9 +24,9 @@ We are **the Organization** under:
 * [Update](%5BHOW-TO%5D-Using-Nginx-with-Phile)
 
 ### Our Team
-* [Sites using Phile](%5BCOMMUNITY%5D-Sites-using-Phile)
+* [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
 * [Plugins](%5BCOMMUNITY%5D-Plugins)
-* [Themes](%5BCOMMUNITY%5D-Themes)
+* [Update](%5BCOMMUNITY%5D-Themes)
 
 ###Mapping
 You are currently here :point_down:         
