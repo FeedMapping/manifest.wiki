@@ -1,4 +1,4 @@
-## Introduction
+## Organization
 You are browsing **our wiki**:    
 [![HYIP World](https://avatars2.githubusercontent.com/u/11951714?v=3&s=200)](https://github.com/hyipworld)    
 We are **the Organization** under:    
