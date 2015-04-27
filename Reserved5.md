@@ -7,7 +7,7 @@
       <th>[[:arrow_backward:|Reserved4]] [[Prev|Reserved4]]<</th>
       <th>[[:repeat:|Reserved5]] [[Reload|Reserved5]]</th>
       <th>Last :fast_forward:</th>
-      <th>[[Next|https://github.com/hyip/info/wiki/Introduction]] [[:arrow_forward:|https://github.com/hyip/info/wiki/Introduction]]</th>
+      <th>[[Next|https://github.com/hyip/info/wiki/Home]] [[:arrow_forward:|https://github.com/hyip/info/wiki/Home]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
@@ -27,7 +27,7 @@ Reserved 5
       <th>[[:arrow_backward:|Reserved4]] [[Prev|Reserved4]]<</th>
       <th>[[:repeat:|Reserved5]] [[Reload|Reserved5]]</th>
       <th>Last :fast_forward:</th>
-      <th>[[Next|https://github.com/hyip/info/wiki/Introduction]] [[:arrow_forward:|https://github.com/hyip/info/wiki/Introduction]]</th>
+      <th>[[Next|https://github.com/hyip/info/wiki/Home]] [[:arrow_forward:|https://github.com/hyip/info/wiki/Home]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
