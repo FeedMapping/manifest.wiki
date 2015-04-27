@@ -4,7 +4,7 @@
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyip/info/wiki]]</th>
       <th>[[:rewind:|https://github.com/hyip/rating]] [[Key|https://github.com/hyip/rating]]</th>
-      <th>[[:arrow_backward:|https://github.com/hyipmonitor/hyipmonitor.github.io]] [[Repo|https://github.com/hyipmonitor/hyipmonitor.github.io]]</th>
+      <th>[[:arrow_backward:|https://github.com/hyipworld/hyipworld.github.io]] [[Repo|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:repeat:|Home]] [[Reload|Home]]</th>
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
       <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
