@@ -111,7 +111,7 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 ![Plugins at Github](http://hyipworld.github.io/images/github/doc/plugins.png)
 
-GitHub Pages currently supports several Jekyll plugins:
+GitHub Pages [currently](https://pages.github.com/versions/) supports several Jekyll plugins:
 
 [Jemoji](https://help.github.com/articles/emoji-on-github-pages) - provides support for emoji within Jekyll posts and pages    
 [Jekyll-mentions](https://help.github.com/articles/mentions-on-github-pages) - provides support for @mentions within Jekyll posts and pages    
