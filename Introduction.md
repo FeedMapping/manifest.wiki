@@ -3,8 +3,8 @@
     <tr>
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
-      <th>[[:rewind:|Home]] [[Intro|Home]]</th>
-      <th>[[:arrow_backward:|Home]] [[Prev|Home]]</th>
+      <th>[[:arrow_backward:|Home]] [[Intro|Home]]</th>
+      <th>[[:rewind:|Home]] [[Prev|Home]]</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
       <th>[[Next|Jekyll]] [[:arrow_forward:|Jekyll]]</th>
       <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
