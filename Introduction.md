@@ -1,7 +1,7 @@
 <table>
   <thead>
     <tr>
-      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
+      <th>[[:arrow_double_up:|https://github.com/hyip/info]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
       <th>:arrow_backward: Intro</th>
@@ -34,10 +34,10 @@ With one and other reason we have setup this repository under an _Organization_ 
 <table>
   <thead>
     <tr>
-      <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
+      <th>[[:arrow_double_up:|https://github.com/hyip/info]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
-      <th>:rewind: Intro</th>
-      <th>:arrow_backward: Prev</th>
+      <th>[[:rewind:|Home]] [[Prev|Home]]</th>
+      <th>:arrow_backward: Intro</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
       <th>[[Next|Jekyll]] [[:arrow_forward:|Jekyll]]</th>
       <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
