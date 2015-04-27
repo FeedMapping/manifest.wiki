@@ -9,7 +9,7 @@
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
       <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
-      <th>[[:arrow_double_down:|https://github.com/hyipscript/hyipscript.github.io/wiki/Home]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Home]]</th>
     </tr>
   </thead>
 </table>
@@ -58,7 +58,7 @@ You are currently here (see the black color box) :point_down:
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
       <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
-      <th>[[:arrow_double_down:|https://github.com/hyipscript/hyipscript.github.io/wiki/Home]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Home]]</th>
     </tr>
   </thead>
 </table>
