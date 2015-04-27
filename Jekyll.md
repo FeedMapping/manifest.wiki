@@ -111,7 +111,14 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 ![Plugins at Github](http://hyipworld.github.io/images/github/doc/plugins.png)
 
-You have 3 options for installing plugins:
+GitHub Pages currently supports several Jekyll plugins:
+
+[Jemoji](https://help.github.com/articles/emoji-on-github-pages) - provides support for emoji within Jekyll posts and pages    
+[Jekyll-mentions](https://help.github.com/articles/mentions-on-github-pages) - provides support for @mentions within Jekyll posts and pages    
+-Jekyll-redirect-from](https://help.github.com/articles/redirects-on-github-pages) - redirects visitors to an updated URL when Jekyll post or page filenames change.    
+[Jekyll-sitemap](https://help.github.com/articles/sitemaps-for-github-pages) - adds a standards compliant sitemap for your GitHub Pages.    
+
+You have 3 options for installing plugins:    
 
 1. In your site source root, make a `_plugins` directory. Place your plugins here. Any file ending in `*.rb` inside this directory will be loaded before Jekyll generates your site.
 2. In your `_config.yml` file, add a new array with the key gems and the values of the gem names of the plugins you’d like to use. An example:
