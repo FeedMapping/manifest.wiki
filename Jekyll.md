@@ -147,6 +147,16 @@ There are a lot of of beautiful plugin from many contributors listed on the plug
 
 At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com/snrbrnjna/422a4b7e017192c284b3): Plugin to manage _http basic auth_ for jekyll generated pages and directories. The plugin creates user-, group- and .htaccess files for the http basic auth stuff to work properly. The `.htaccess` files are merged into the other jekyll generated pages. This is possible by using [jekyll_auth.rb](https://github.com/benbalter/jekyll-auth) a simple way to use Github Oauth to serve a protected jekyll site to your GitHub organization.
 
+## Work around --safe mode
+
+If you want to run Jekyll with plugins. This will complicates your deployment because GitHub Pages runs Jekyll in --safe mode, which quite reasonably prevents the running of arbitrary Ruby code on the GitHub servers.    
+There are some work around pepople took to overcome this limitation as below:
+    * [streamline](http://blog.nitrous.io/2013/08/30/using-jekyll-plugins-on-github-pages.html) the process using [rakefile](http://www.sitepoint.com/jekyll-plugins-github/)
+    * [configure](http://stackoverflow.com/questions/28249255/how-do-i-configure-github-to-use-non-supported-jekyll-site-plugins) GitHub to use non-supported Jekyll site plugins
+    * Check out a new master branch check [here](http://davidensinger.com/2013/04/deploying-jekyll-to-github-pages/).
+
+Despite off all choice above we would prefer to consider the *GitHub API*.
+
 
 # GitHub API
 
