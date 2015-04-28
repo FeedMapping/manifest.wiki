@@ -151,9 +151,9 @@ At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com
 
 If you want to run Jekyll with plugins. This will complicates your deployment because GitHub Pages runs Jekyll in --safe mode, which quite reasonably prevents the running of arbitrary Ruby code on the GitHub servers.    
 There are some work around pepople took to overcome this limitation as below:
-    * [streamline](http://blog.nitrous.io/2013/08/30/using-jekyll-plugins-on-github-pages.html) the process using [rakefile](http://www.sitepoint.com/jekyll-plugins-github/)
-    * [configure](http://stackoverflow.com/questions/28249255/how-do-i-configure-github-to-use-non-supported-jekyll-site-plugins) GitHub to use non-supported Jekyll site plugins
-    * Check out a new master branch check [here](http://davidensinger.com/2013/04/deploying-jekyll-to-github-pages/).
+* [streamline](http://blog.nitrous.io/2013/08/30/using-jekyll-plugins-on-github-pages.html) the process using [rakefile](http://www.sitepoint.com/jekyll-plugins-github/)
+* [configure](http://stackoverflow.com/questions/28249255/how-do-i-configure-github-to-use-non-supported-jekyll-site-plugins) GitHub to use non-supported Jekyll site plugins
+* Check out a new master branch check [here](http://davidensinger.com/2013/04/deploying-jekyll-to-github-pages/).
 
 Despite off all choice above we would prefer to consider the *GitHub API*.
 
