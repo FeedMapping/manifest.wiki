@@ -113,10 +113,10 @@ This makes it easy to see that a plugin is hooked into Jekyll in the `generate` 
 
 GitHub Pages [currently](https://pages.github.com/versions/) supports several Jekyll plugins:
 
-[Jemoji](https://help.github.com/articles/emoji-on-github-pages) - provides support for emoji within Jekyll posts and pages    
-[Jekyll-mentions](https://help.github.com/articles/mentions-on-github-pages) - provides support for @mentions within Jekyll posts and pages    
-[Jekyll-redirect-from](https://help.github.com/articles/redirects-on-github-pages) - redirects visitors to an updated URL when Jekyll post or page filenames change.    
-[Jekyll-sitemap](https://help.github.com/articles/sitemaps-for-github-pages) - adds a standards compliant sitemap for your GitHub Pages.    
+* [Jemoji](https://help.github.com/articles/emoji-on-github-pages) - provides support for emoji within Jekyll posts and pages    
+* [Jekyll-mentions](https://help.github.com/articles/mentions-on-github-pages) - provides support for @mentions within Jekyll posts and pages    
+* [Jekyll-sitemap](https://help.github.com/articles/sitemaps-for-github-pages) - adds a standards compliant sitemap for your GitHub Pages.    
+* [Jekyll-redirect-from](https://help.github.com/articles/redirects-on-github-pages) - redirects visitors to an updated URL when Jekyll post or page filenames change. See [here](https://divshot.com/blog/web-development/advanced-jekyll-features/) also for more information.    
 
 You have 3 options for installing plugins:    
 
