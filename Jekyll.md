@@ -149,7 +149,7 @@ At last but not least is [Jekyll Http Basic Auth Plugin](https://gist.github.com
 
 ## Work around --safe mode
 
-From the above sample a custom plugins id definitely can be used to update our page dynamically. However if you want to run Jekyll with plugins. This will complicates your deployment because GitHub Pages runs Jekyll in --safe mode, which quite reasonably prevents the running of arbitrary Ruby code on the GitHub servers. 
+From the above sample a custom plugins can definitely be used to update our page dynamically. However if you want to run Jekyll with plugins. This will complicates your deployment because GitHub Pages runs Jekyll in --safe mode, which quite reasonably prevents the running of arbitrary Ruby code on the GitHub servers. 
 
 There were some work around to overcome this limitation we got from external sources as described below:
 * Check out a [new master branch](http://davidensinger.com/2013/04/deploying-jekyll-to-github-pages/).
