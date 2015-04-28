@@ -156,7 +156,7 @@ There were some work around to overcome this limitation we got from external sou
 * [Streamline](http://blog.nitrous.io/2013/08/30/using-jekyll-plugins-on-github-pages.html) or [automate](http://ixti.net/software/2013/01/28/using-jekyll-plugins-on-github-pages.html) the process using [rakefile](http://www.sitepoint.com/jekyll-plugins-github/)
 * [Configure](http://stackoverflow.com/questions/28249255/how-do-i-configure-github-to-use-non-supported-jekyll-site-plugins) GitHub to use non-supported Jekyll site plugins
 
-Despite off all choice above, since we could not find a recommendation nor a support in to the method from GitHub it self, we would prefer to consider another option that officially featured, the *GitHub API*.
+Despite off all choice above, since we could not find a recommendation nor a support in to the method from GitHub it self, we would prefer to consider another option that officially featured as the best way to integrate with GitHub., the *GitHub API*.
 
 
 # GitHub API
