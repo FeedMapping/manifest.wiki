@@ -6,8 +6,8 @@
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
       <th>:arrow_backward: Intro</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
-      <th>[[Next|Jekyll]] [[:arrow_forward:|Jekyll]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Next|Repository]] [[:arrow_forward:|Repository]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
@@ -39,8 +39,8 @@ With one and other reason we have setup this repository under an _Organization_ 
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
       <th>:arrow_backward: Intro</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
-      <th>[[Next|Jekyll]] [[:arrow_forward:|Jekyll]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Next|Repository]] [[:arrow_forward:|Repository]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
