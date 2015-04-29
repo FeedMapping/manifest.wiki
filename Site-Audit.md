@@ -25,6 +25,7 @@
 ***
 Axandra Search Engine Facts <facts@facts.axandra.com>    
 Search Engine Facts 28 April 2015    
+Tue, Apr 28, 2015 at 10:49 PM        
 
 Welcome to the latest issue of the Search Engine Facts newsletter.    
 Ever since Google announced their new mobile ranking algorithm, many webmasters were afraid of the upcoming 'mobilegeddon'. Google released the new algorithm on April, 21st. Was it as bad as expected? Do you still have to adjust your web pages?
