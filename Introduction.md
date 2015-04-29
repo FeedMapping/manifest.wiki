@@ -56,6 +56,7 @@ Most Forked / Watched
 * [Most Starred](https://github.com/search?q=stars:%3E1&s=stars&type=Repositories)
 * [Most Forked](https://github.com/search?o=desc&q=stars:%3E1&s=forks&type=Repositories)
 
+![GitHub Office](http://www.wired.com/wp-content/uploads/2015/03/20130925-GITHUB-NEW-OFFICE-232edit-1024x682.jpg)
 #Our Repo
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
