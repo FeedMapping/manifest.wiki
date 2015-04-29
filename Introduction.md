@@ -71,7 +71,9 @@ A repository is the most basic element of GitHub. They're easiest to imagine as 
 There 2 kind of repositories:
 * __Personal repositories__  belong to user accounts, so after you've signed up for GitHub, you can [create your first repository!](https://help.github.com/articles/creating-a-new-repository/) 
 
-* __organization repositories__. Using the user account you can create also a new organization by either [setting up a new organization](https://help.github.com/articles/creating-a-new-organization-account/) or converting an existing personal account into an organization. Organizations are great for businesses and large open-source projects that need multiple owners and administrators. For more information on how organizations can help you collaborate on a project, see [this article](https://help.github.com/articles/what-s-the-difference-between-user-and-organization-accounts) on the difference between user accounts and organizations.
+* __organization repositories__. Using the user account you can create also a new organization by either [setting up a new organization](https://help.github.com/articles/creating-a-new-organization-account/) or converting an existing personal account into an organization. 
+
+Organizations are great for businesses and large open-source projects that need multiple owners and administrators. For more information on how organizations can help you collaborate on a project, see [this article](https://help.github.com/articles/what-s-the-difference-between-user-and-organization-accounts) on the difference between user accounts and organizations.
 
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
