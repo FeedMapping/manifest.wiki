@@ -4,10 +4,10 @@
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
-      <th>[[:arrow_backward:|Introduction]] [[Prev|Introduction]]<</th>
-      <th>[[:repeat:|Jekyll]] [[Reload|Jekyll]]</th>
+      <th>[[:arrow_backward:|GitHub Pages]] [[Prev|GitHub Pages]]<</th>
+      <th>[[:repeat:|Using Jekyll]] [[Reload|Using Jekyll]]</th>
       <th>[[Next|Site Audit]] [[:arrow_forward:|Site Audit]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
@@ -312,10 +312,10 @@ Having discussed in detail what we could do with [*jekyll*](http://en.wikipedia.
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
-      <th>[[:arrow_backward:|Introduction]] [[Prev|Introduction]]<</th>
-      <th>[[:repeat:|Jekyll]] [[Reload|Jekyll]]</th>
+      <th>[[:arrow_backward:|GitHub Pages]] [[Prev|GitHub Pages]]<</th>
+      <th>[[:repeat:|Using Jekyll]] [[Reload|Using Jekyll]]</th>
       <th>[[Next|Site Audit]] [[:arrow_forward:|Site Audit]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
