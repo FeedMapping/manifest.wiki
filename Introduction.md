@@ -14,7 +14,9 @@
   </thead>
 </table>
 
-Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki). We have started our documentation by the [tutorial](https://github.com/hyipworld/hyipworld.github.io) on how we ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
+Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki).    
+
+We have started our documentation by the [tutorial](https://github.com/hyipworld/hyipworld.github.io) on how we ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
 
 #GitHub
 ![GitHub Office](http://www.wired.com/wp-content/uploads/2015/03/20130925-GITHUB-NEW-OFFICE-232edit-1024x682.jpg)
