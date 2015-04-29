@@ -4,7 +4,7 @@
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
-      <th>[[:arrow_backward:|Site Audit]] [[Prev|Site Audit]]<</th>
+      <th>[[:arrow_backward:|Introduction]] [[Prev|Introduction]]<</th>
       <th>[[:repeat:|Repository]] [[Reload|Repository]]</th>
       <th>[[Next|GitHub Pages]] [[:arrow_forward:|GitHub Pages]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
