@@ -68,7 +68,7 @@ Most Forked / Watched
 
 A repository is the most basic element of GitHub. They're easiest to imagine as a project's folder. A repository contains all of the project files (including documentation), and stores each file's revision history. Repositories can have multiple collaborators and can be either public or private. On GitHub, you can store all kinds of projects in repositories. [Here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) are Good Resources for Learning Git and GitHub. 
 
-##Kind of Repo
+##Repo on GitHub
 There are 2 kind of repositories:
 * __Personal repositories__ . This repositories belong to user accounts, so after you've signed up for GitHub, you can [create your first repository!](https://help.github.com/articles/creating-a-new-repository/) 
 
