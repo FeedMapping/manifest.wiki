@@ -35,19 +35,6 @@ With the collaborative features of GitHub.com, our desktop apps, and GitHub Ente
 Originally founded by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
 
 ###Competitor
-A comprehensive list of competitors and best alternatives to GitHub (sorted Alphabetically):    
-* [JIRA](https://www.atlassian.com/software/jira) see [wiki](http://en.wikipedia.org/wiki/JIRA)
-* Assembla
-* Beanstalk
-* Bitbucket
-* CollabNet TeamForge
-* Desk.com
-* Freshdesk
-* Freshservice
-* Kiln
-* TeamSupport.com
-* Zendesk
-* Zoho BugTracker
 
 [Comparison](http://en.wikipedia.org/wiki/Comparison_of_source_code_hosting_facilities) of source code hosting facilities on Feb 2015 showing GitHub as the most popular one with 8M Users followed by [Sourceforge](http://en.wikipedia.org/wiki/SourceForge) with 3.5M Users and [BitBucket](http://en.wikipedia.org/wiki/Bitbucket) with 2.5M Users. Bitbucket was previously an independent startup, founded by Jesper Nøhr. On 29 September 2010, Bitbucket was acquired by Aussie tech giant [Atlassian](http://en.wikipedia.org/wiki/Atlassian) the developer of [JIRA](http://en.wikipedia.org/wiki/JIRA). Initially, Bitbucket only offered hosting support for [Mercurial](http://en.wikipedia.org/wiki/Mercurial) projects. On 3 October 2011, Bitbucket officially announced support for Git hosting
 
