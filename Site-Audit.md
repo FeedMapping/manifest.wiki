@@ -86,6 +86,7 @@ Before you make your web pages mobile-friendly, make sure that everything else i
 ***
 Link-Assistant.Com    
 support@link-assistant.com via seo-software-mailer.com    
+Wed, Apr 29, 2015 at 2:09 AM    
 
 Hi Tophyips,    
 
