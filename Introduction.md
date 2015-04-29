@@ -48,20 +48,6 @@ Sourceforge's traditional revenue model is through advertising banner sales on t
 [Comparing](https://nudowdeployer.wordpress.com/2013/07/23/github-vs-bitbucket-2/) the the services only by cost is almost like comparing apples to oranges. Github charges you by the number of private repositories while the number of _users that can collaborate on these repositories is unlimited_. BitBucket charges by the number of users that are on your team or are collaborating on your projects, while _the number of repositories is unlimited_. For example, the Github [“micro”](https://github.com/pricing) plan allows you to create 5 private repositories and _unlimited collaborators_ for $7/m while the smallest plan on BitBucket allows 10 users to _unlimited private repositories_ for $10/m.    
 Despite of lacking on the popularity, the scheme seems positioned Bitbucket to succeed across the overall enterprise. [This report](http://techcrunch.com/2013/10/13/atlassian-earned-150m-in-revenues-last-year-but-competition-intensifies-with-collaboration-providers/) stated that Atlassian had its first $100M+ revenue year in 2011 while GitHub closed a round of venture capital funding for around $100M in 2012.
 
-##Most popular repositories
-
-Programming language [Go](https://www.google.co.id/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CJkBEBYwAQ&url=http%3A%2F%2Fcode.tutsplus.com%2Ftutorials%2Fwhat-is-go--cms-21635&ei=q_VAVbCkGIi7uASL14GwDQ&usg=AFQjCNELGl8p6VNJw-L_Y0ATdhq0L9j5fg&bvm=bv.92189499,d.c2E), initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). Google has announced a [Bidding farewell](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html) to their own project hosting service [Google Code](http://en.wikipedia.org/wiki/Google_Code) that was opened in 2006.
-
-Now, pretty much everyone hosts their open source projects on GitHub, including Google, Facebook, Twitter. It will also be following Microsoft’s decision earlier this week to open source its programming framework [.NET](https://github.com/Microsoft/dotnet) and host it on GitHub.
-
-Top trending repositories
-* [About today](https://github.com/trending)
-* [About this week](https://github.com/trending?l=lua&since=weekly)
-
-Most Forked / Watched
-* [Most Starred](https://github.com/search?q=stars:%3E1&s=stars&type=Repositories)
-* [Most Forked](https://github.com/search?o=desc&q=stars:%3E1&s=forks&type=Repositories)
-
 #Repository
 
 [Repository](http://en.wikipedia.org/wiki/Repository) commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a [source control system](http://en.wiktionary.org/wiki/source_control), technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes
@@ -83,6 +69,19 @@ Organizations are great for businesses and large open-source projects that need 
     
 See also [Linking Bitbucket and GitHub accounts to JIRA](https://confluence.atlassian.com/display/BITBUCKET/Linking+Bitbucket+and+GitHub+accounts+to+JIRA)
 
+##Most popular repositories
+
+Programming language [Go](https://www.google.co.id/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CJkBEBYwAQ&url=http%3A%2F%2Fcode.tutsplus.com%2Ftutorials%2Fwhat-is-go--cms-21635&ei=q_VAVbCkGIi7uASL14GwDQ&usg=AFQjCNELGl8p6VNJw-L_Y0ATdhq0L9j5fg&bvm=bv.92189499,d.c2E), initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). Google has announced a [Bidding farewell](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html) to their own project hosting service [Google Code](http://en.wikipedia.org/wiki/Google_Code) that was opened in 2006.
+
+Now, pretty much everyone hosts their open source projects on GitHub, including Google, Facebook, Twitter. It will also be following Microsoft’s decision earlier this week to open source its programming framework [.NET](https://github.com/Microsoft/dotnet) and host it on GitHub.
+
+Top trending repositories
+* [About today](https://github.com/trending)
+* [About this week](https://github.com/trending?l=lua&since=weekly)
+
+Most Forked / Watched
+* [Most Starred](https://github.com/search?q=stars:%3E1&s=stars&type=Repositories)
+* [Most Forked](https://github.com/search?o=desc&q=stars:%3E1&s=forks&type=Repositories)
 
 ##Our Repo
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
