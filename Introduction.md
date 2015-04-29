@@ -34,6 +34,23 @@ With the collaborative features of GitHub.com, our desktop apps, and GitHub Ente
 
 Originally founded by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
 
+###Competitor
+A comprehensive list of competitors and best alternatives to GitHub (sorted Alphabetically):    
+* [JIRA](https://www.atlassian.com/software/jira) see [wiki](http://en.wikipedia.org/wiki/JIRA)
+* Assembla
+* Beanstalk
+* Bitbucket
+* CollabNet TeamForge
+* Desk.com
+* Freshdesk
+* Freshservice
+* Kiln
+* TeamSupport.com
+* Zendesk
+* Zoho BugTracker
+
+[Comparing](https://nudowdeployer.wordpress.com/2013/07/23/github-vs-bitbucket-2/) the two services only by cost is almost like comparing apples to oranges. Github charges you by the number of private repositories while the number of users that can collaborate on these repositories is unlimited. BitBucket charges by the number of users that are on your team or are collaborating on your projects, while the number of repositories is unlimited. For example, the Github “micro” plan allows you to create 5 private repositories and unlimited collaborators for $7/m while the smallest plan on BitBucket allows 10 users to unlimited private repositories for $10/m.
+
 ##Most popular repositories
 Top trending repositories
 * [About today](https://github.com/trending)
