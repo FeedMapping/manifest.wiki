@@ -33,10 +33,10 @@ In the news: page speed might not be a ranking factor anymore, site-wide footer 
 
 Table of contents:
 
-[Facts of the week](https://mail.google.com/mail/u/0/#14d00cff35cea034_facts)
-[Search engine news and articles of the week](https://mail.google.com/mail/u/0/#14d00cff35cea034_senews)
-[Recommended resources](https://mail.google.com/mail/u/0/#14d00cff35cea034_misc)
-[Previous articles](https://mail.google.com/mail/u/0/#14d00cff35cea034_previous)
+[Facts of the week](https://mail.google.com/mail/u/0/#14d00cff35cea034_facts)    
+[Search engine news and articles of the week](https://mail.google.com/mail/u/0/#14d00cff35cea034_senews)    
+[Recommended resources](https://mail.google.com/mail/u/0/#14d00cff35cea034_misc)    
+[Previous articles](https://mail.google.com/mail/u/0/#14d00cff35cea034_previous)    
 
 We hope that you enjoy this newsletter and that it helps you to get more out of your website. Please pass this newsletter on to your friends.
 
