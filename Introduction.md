@@ -19,11 +19,11 @@ Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworl
 #GitHub
 ##What is GitHub
 ###Wiki
-Here is what stated on Wiki
+Here is what stated on Wiki    
 [_GitHub_](http://www.google.co.id/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0CCYQFjAC&url=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGitHub&ei=Y1dAVcGNFYnHuASxooCgBw&usg=AFQjCNFVp7kCuTXn8TmgS_blFT4zwADiBw&sig2=cy8O-ibX2vXIQ4UR-TcjDQ&bvm=bv.91665533,d.c2E) is a web-based Git repository hosting service, which offers all of the distributed revision control and source code management (SCM) functionality of Git as well as adding its own features.
 
 ###About
-Here is what GitHub stated about them selves
+Here is what GitHub stated about them selves    
 [_GitHub_](https://github.com/about) is the best place to share code with friends, co-workers, classmates, and complete strangers. Over eight million people use GitHub to build amazing things together.
 
 #Our Repo
