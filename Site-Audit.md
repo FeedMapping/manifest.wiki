@@ -84,7 +84,28 @@ While the mobile-friendly change is important, we still use a variety of signals
 
 Before you make your web pages mobile-friendly, make sure that everything else is correct. Many things are much more important. Use the Top 10 Optimizer and the website audit tool in SEOprofiler to optimize your pages for Google and other search engines:
 ***
+Link-Assistant.Com    
+support@link-assistant.com via seo-software-mailer.com    
 
+Hi Tophyips,    
+
+SEO is changing quickly - what was a commonly used practice yesterday turns into a big SEO mistake today. Are you keeping up?    
+
+Industry experts reveal 5 things SEOs are doing wrong and share their proven SEO practices for modern SEO.    
+
+Tophyips, make sure you aren't making these mistakes too.    
+
+
+The SEO PowerSuite team has recently been to BrightonSEO, a huge search marketing conference in the UK, and we're back with lots of invaluable takeaways from the event's top-notch speakers.
+
+We couldn't leave this knowledge to ourselves – so we threw together a list of 5 common mistakes made by SEOs today that we found the most surprising. Enjoy!
+
+
+Here're the [5 common SEO mistakes](http://www.link-assistant.com/brightonseo-conference.html?SNSubscribed=true&utm_source=email&utm_medium=broadcast&utm_campaign=brighton-04142015) that may be damaging your rankings now
+
+
+Cheers,
+Link-Assistant.Com 
 ***
 
 <table>
