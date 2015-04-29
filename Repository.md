@@ -22,10 +22,10 @@ Reserved 4
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
-      <th>[[:arrow_backward:|Site Audit]] [[Prev|Site Audit]]<</th>
-      <th>[[:repeat:|Reserved4]] [[Reload|Reserved4]]</th>
-      <th>[[Next|Reserved5]] [[:arrow_forward:|Reserved5]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[:arrow_backward:|Introduction]] [[Prev|Introduction]]<</th>
+      <th>[[:repeat:|Repository]] [[Reload|Repository]]</th>
+      <th>[[Next|GitHub Pages]] [[:arrow_forward:|GitHub Pages]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
     </tr>
