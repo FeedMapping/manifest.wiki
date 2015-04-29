@@ -45,7 +45,7 @@ Originally founded on October 1, 2007 and was launched in April 2008 by Tom Pres
 
 ##Most popular repositories
 
-Programming language Go, initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). Google has announced a [Bidding farewell](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html) to their own project hosting service [Google Code](http://en.wikipedia.org/wiki/Google_Code) that was opened in 2006.
+Programming language [Go](https://www.google.co.id/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CJkBEBYwAQ&url=http%3A%2F%2Fcode.tutsplus.com%2Ftutorials%2Fwhat-is-go--cms-21635&ei=q_VAVbCkGIi7uASL14GwDQ&usg=AFQjCNELGl8p6VNJw-L_Y0ATdhq0L9j5fg&bvm=bv.92189499,d.c2E), initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). Google has announced a [Bidding farewell](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html) to their own project hosting service [Google Code](http://en.wikipedia.org/wiki/Google_Code) that was opened in 2006.
 
 Now, pretty much everyone hosts their open source projects on GitHub, including Google, Facebook, Twitter. It will also be following Microsoft’s decision earlier this week to open source its programming framework [.NET](https://github.com/Microsoft/dotnet) and host it on GitHub.
 
