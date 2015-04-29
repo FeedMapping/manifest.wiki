@@ -64,7 +64,7 @@ Most Forked / Watched
 
 #Our Repo
 
-Repository commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a source control system, technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes
+[Repository](http://en.wikipedia.org/wiki/Repository) commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a [source control system](http://en.wiktionary.org/wiki/source_control), technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes
 
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
