@@ -16,8 +16,21 @@
 
 Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki). We have started our documentation by the [tutorial](https://github.com/hyipworld/hyipworld.github.io) on how we ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
 
+#GitHub
+##What is GitHub
+###Wiki
+Here is what stated on Wiki
+[_GitHub_](http://www.google.co.id/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0CCYQFjAC&url=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGitHub&ei=Y1dAVcGNFYnHuASxooCgBw&usg=AFQjCNFVp7kCuTXn8TmgS_blFT4zwADiBw&sig2=cy8O-ibX2vXIQ4UR-TcjDQ&bvm=bv.91665533,d.c2E) is a web-based Git repository hosting service, which offers all of the distributed revision control and source code management (SCM) functionality of Git as well as adding its own features.
+
+###About
+Here is what GitHub stated about them selves
+[_GitHub_](https://github.com/about) is the best place to share code with friends, co-workers, classmates, and complete strangers. Over eight million people use GitHub to build amazing things together.
+
+#Our Repo
+With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
+
+
 #GitHub Pages
-_GitHub_ is a web-based Git repository hosting service, which offers all of the distributed revision control and source code management (SCM) functionality of Git as well as adding its own features.
 
 By porting the template on a repository then we have an option to publihs it as [*GitHub Pages*](https://help.github.com/articles/what-are-github-pages/). _GitHub Pages_ are public webpages hosted and published through [*our site*](http://www.hyip.world/). You can create and publish _GitHub Pages_ online using the Automatic Page Generator. 
 
@@ -26,10 +39,6 @@ There are two basic types of _GitHub Pages_: [*User/Organization Pages*](https:/
 User Pages can be built by any user account with a verified email address. They can also use deploy keys to automate the process. Organization Pages can be built by any member with push access to the repository and a verified email address. To automate builds, you can set up a machine user as a member of your organization. Deploy keys aren't supported for Organization Pages.
 
 Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for sensitive transactions, like sending passwords or credit card numbers. Note that Pages are always publicly accessible when published, even if their repository is private.
-
-#Our Repo
-With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
-
 ***
 <table>
   <thead>
