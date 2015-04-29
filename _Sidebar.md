@@ -14,7 +14,7 @@ We are **the Organization** under:
 * [[Introduction]]
 * [[Repository]]
 * [[GiHub Pages]]
-* [[Jekyll]]
+* [[Using Jekyll]]
 * [[Site Audit]]
 
 ### Library
