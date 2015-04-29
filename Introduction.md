@@ -17,6 +17,7 @@
 Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworld.github.io/wiki). We have started our documentation by the [tutorial](https://github.com/hyipworld/hyipworld.github.io) on how we ported our site template on [*GitHub*](http://en.wikipedia.org/wiki/GitHub). Let discuss here what we could do with it.
 
 #GitHub
+![GitHub Office](http://www.wired.com/wp-content/uploads/2015/03/20130925-GITHUB-NEW-OFFICE-232edit-1024x682.jpg)
 ##What is GitHub
 ###Wiki
 Here is what stated on Wiki:    
@@ -33,7 +34,6 @@ Here is what GitHub stated about them selves:
 With the collaborative features of GitHub.com, our desktop apps, and GitHub Enterprise, it has never been easier for individuals and teams to write better code, faster.    
 
 Originally founded on October 1, 2007 and was launched in April 2008 by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
-![GitHub Office](http://www.wired.com/wp-content/uploads/2015/03/20130925-GITHUB-NEW-OFFICE-232edit-1024x682.jpg)
 
 ###Competitor
 
