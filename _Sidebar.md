@@ -12,10 +12,10 @@ We are **the Organization** under:
 
 ### Contents
 * [[Introduction]]
+* [[Repository]]
+* [[GiHub Pages]]
 * [[Jekyll]]
 * [[Site Audit]]
-* [[Reserved4]]
-* [[Reserved5]]
 
 ### Library
 * [Forked Application List](%5BHOW-TO%5D-Installation)
