@@ -76,15 +76,16 @@ There are 2 kind of repositories:
 
 Organizations are great for businesses and large open-source projects that need multiple owners and administrators. For more information on how organizations can help you collaborate on a project, see [this article](https://help.github.com/articles/what-s-the-difference-between-user-and-organization-accounts) on the difference between user accounts and organizations.
 
-##Our Repo
-With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
-
 [Here](https://help.github.com/categories/repositories/) you will find articles about repositories including:
 *  [About Webhooks](https://help.github.com/articles/about-webhooks/)
 *  [Open source licensing](https://help.github.com/articles/open-source-licensing/)
 *  [Integrating JIRA with your projects](https://help.github.com/articles/integrating-jira-with-your-projects/)    
+    
 See also [Linking Bitbucket and GitHub accounts to JIRA](https://confluence.atlassian.com/display/BITBUCKET/Linking+Bitbucket+and+GitHub+accounts+to+JIRA)
 
+
+##Our Repo
+With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
 #GitHub Pages
 
