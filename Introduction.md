@@ -32,7 +32,7 @@ Here is what GitHub stated about them selves:
 
 With the collaborative features of GitHub.com, our desktop apps, and GitHub Enterprise, it has never been easier for individuals and teams to write better code, faster.    
 
-Originally founded by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
+Originally founded on October 1, 2007 and was launched in April 2008 by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
 
 ###Competitor
 
