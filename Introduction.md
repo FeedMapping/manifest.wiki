@@ -18,7 +18,7 @@ Welcome to the [hyipworld.github.io wiki!](https://github.com/hyipworld/hyipworl
 
 #GitHub
 ![GitHub Office](http://www.wired.com/wp-content/uploads/2015/03/20130925-GITHUB-NEW-OFFICE-232edit-1024x682.jpg)
-##What is GitHub
+##What is GitHub?
 ###Wiki
 Here is what stated on Wiki:    
    
