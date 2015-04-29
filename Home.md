@@ -27,10 +27,10 @@ We are **the Organization** under:
 
 ### Contents
 * [[Introduction]]
-* [[Jekyll]]
+* [[Repository]]
+* [[GiHub Pages]]
+* [[Using Jekyll]]
 * [[Site Audit]]
-* [[Reserved4]]
-* [[Reserved5]]
 
 ### Library
 * [Forked Application List](%5BHOW-TO%5D-Installation)
