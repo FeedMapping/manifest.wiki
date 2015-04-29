@@ -84,6 +84,8 @@ Organizations are great for businesses and large open-source projects that need 
 ##Our Repo
 With one and other reason we have setup this repository under an _Organization_ called [*hyipworld*](https://github.com/hyipworld) which you can find our first tutorial to generate [_Organization Pages_](https://github.com/hyipworld/hyipworld.github.io) as well this [*GitHub Wiki*](https://help.github.com/articles/about-github-wikis/) as the place to host our project documentation that you are reading now.
 
+We will discuss in this documentation about our project repository including what files we have uploaded, how the file are placed and controlled and how they are published using GitHub Pages and Jekyll.
+
 #GitHub Pages
 
 By porting the template on a repository then we have an option to publihs it as [*GitHub Pages*](https://help.github.com/articles/what-are-github-pages/). _GitHub Pages_ are public webpages hosted and published through [*our site*](http://www.hyip.world/). You can create and publish _GitHub Pages_ online using the Automatic Page Generator. 
