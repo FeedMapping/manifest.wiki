@@ -23,13 +23,14 @@
 5. Estimate your progress
 
 ***
-Axandra Search Engine Facts <facts@facts.axandra.com>
-Search Engine Facts 28 April 2015
+Axandra Search Engine Facts <facts@facts.axandra.com>    
+Search Engine Facts 28 April 2015    
 
-Welcome to the latest issue of the Search Engine Facts newsletter.
+Welcome to the latest issue of the Search Engine Facts newsletter.    
 Ever since Google announced their new mobile ranking algorithm, many webmasters were afraid of the upcoming 'mobilegeddon'. Google released the new algorithm on April, 21st. Was it as bad as expected? Do you still have to adjust your web pages?
 
 In the news: page speed might not be a ranking factor anymore, site-wide footer links still seem to work, mobile results get new breadcrump design, and more.
+
 Table of contents:
 
 [Facts of the week](https://mail.google.com/mail/u/0/#14d00cff35cea034_facts)
@@ -44,28 +45,28 @@ Best regards,
 Andre Voget, johannes Selbach, Axandra
 
 ***
-1. Mobilegeddon is here and it is not as bad as expected
-Ever since Google announced their new mobile ranking algorithm, many webmasters were afraid of the upcoming 'mobilegeddon'. Google released the new algorithm on April, 21st. Was it as bad as expected? Do you still have to adjust your web pages?
-What exactly is Google's new algorithm?
+1. Mobilegeddon is here and it is not as bad as expected    
+Ever since Google announced their new mobile ranking algorithm, many webmasters were afraid of the upcoming 'mobilegeddon'. Google released the new algorithm on April, 21st. Was it as bad as expected? Do you still have to adjust your web pages?    
+What exactly is Google's new algorithm?    
 
-On 21 April, Google released a new ranking algorithm that changes the way web pages are ranked in Google's mobile results. According to Google, web pages that do not display correctly on mobile phones, will get lower rankings than before:
+On 21 April, Google released a new ranking algorithm that changes the way web pages are ranked in Google's mobile results. According to Google, web pages that do not display correctly on mobile phones, will get lower rankings than before:    
 
-mobile vs. not mobile
+mobile vs. not mobile    
 
-According to Google, there are 4.7% more mobile-friendly websites today than two months ago, when Google announced the new algorithm. The update doesn’t apply to all devices or results:
+According to Google, there are 4.7% more mobile-friendly websites today than two months ago, when Google announced the new algorithm. The update doesn’t apply to all devices or results:    
 
-it affects only search rankings on mobile phones
-it applies to individual pages of a site, not the entire website
-it is a global algorithm update that affects search results in all languages
-Many webmasters changed their websites - was it worth it?
+it affects only search rankings on mobile phones    
+it applies to individual pages of a site, not the entire website    
+it is a global algorithm update that affects search results in all languages    
+Many webmasters changed their websites - was it worth it?    
 
-It seems that Google hasn't put much weight on it in the rankings yet. The mobile results haven't changed dramatically and for most websites, the effect seems to be small. Some websites saw dropped rankings for some of their keywords but not for all.
+It seems that Google hasn't put much weight on it in the rankings yet. The mobile results haven't changed dramatically and for most websites, the effect seems to be small. Some websites saw dropped rankings for some of their keywords but not for all.    
 
 Of course, it might be too early to tell as Google said that rolling out the update would take several days.
 
 Before you change your web pages, consider this
 
-When Google announced that secure websites would get an advantage, a lot of websites added SSL certificates in a hurry and encountered many problems that were hard to fix (broken security certificates, broken plugins, less relevant AdSense ads, etc.). So far, HTTPS sites don't seem to rank better than regular websites.
+When Google announced that secure websites would get an advantage, a lot of websites added SSL certificates in a hurry and encountered many problems that were hard to fix (broken security certificates, broken plugins, less relevant AdSense ads, etc.). So far, HTTPS sites don't seem to rank better than regular websites.    
 The new mobile algorithm could be similar. A new mobile website can also cause problems:
 
 for many websites, mobile traffic is worth less than desktop traffic
