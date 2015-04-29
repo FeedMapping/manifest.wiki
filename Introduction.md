@@ -49,6 +49,8 @@ A comprehensive list of competitors and best alternatives to GitHub (sorted Alph
 * Zendesk
 * Zoho BugTracker
 
+[Comparison](http://en.wikipedia.org/wiki/Comparison_of_source_code_hosting_facilities) of source code hosting facilities on Feb 2015 showing GitHub as the most popular one with 8M Users followed by [Sourceforge](http://en.wikipedia.org/wiki/SourceForge) with 3.5M Users and [BitBucket](http://en.wikipedia.org/wiki/Bitbucket) with 2.5M Users.
+
 [Comparing](https://nudowdeployer.wordpress.com/2013/07/23/github-vs-bitbucket-2/) the two services only by cost is almost like comparing apples to oranges. Github charges you by the number of private repositories while the number of users that can collaborate on these repositories is unlimited. BitBucket charges by the number of users that are on your team or are collaborating on your projects, while the number of repositories is unlimited. For example, the Github “micro” plan allows you to create 5 private repositories and unlimited collaborators for $7/m while the smallest plan on BitBucket allows 10 users to unlimited private repositories for $10/m.
 
 ##Most popular repositories
