@@ -7,7 +7,7 @@
       <th>[[:arrow_backward:|https://github.com/hyipworld/hyipworld.github.io]] [[Core|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:repeat:|Home]] [[Reload|Home]]</th>
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Site Audit]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Home]]</th>
     </tr>
@@ -56,7 +56,7 @@ You are currently here (see the black color box) :point_down:
       <th>[[:arrow_backward:|https://github.com/hyipworld/hyipworld.github.io]] [[Core|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:repeat:|Home]] [[Reload|Home]]</th>
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
-      <th>[[Last|Reserved5]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Home]]</th>
     </tr>
