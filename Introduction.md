@@ -42,7 +42,7 @@ Originally founded on October 1, 2007 and was launched in April 2008 by Tom Pres
 
 ##Most popular repositories
 
-Programming language Go, initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). Google has announced a [Bidding farewell](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html) to their own service  [Google Code](http://en.wikipedia.org/wiki/Google_Code) founded in 2006.
+Programming language Go, initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). Google has announced a [Bidding farewell](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html) to their own project hosting service [Google Code](http://en.wikipedia.org/wiki/Google_Code) founded in 2006.
 
 It will also be following Microsoft’s decision earlier this week to open source its programming framework [.NET](https://github.com/Microsoft/dotnet) and host it on GitHub.
 
