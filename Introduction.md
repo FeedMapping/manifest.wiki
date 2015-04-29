@@ -35,7 +35,11 @@ With the collaborative features of GitHub.com, our desktop apps, and GitHub Ente
 Originally founded by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
 
 ##Most popular repositories
-* [Top 25 trending repositories](https://github.com/trending)
+Top trending repositories
+* [About today](https://github.com/trending)
+* [About this week](https://github.com/trending?l=lua&since=weekly)
+
+Most Forked / Watched
 * [Most Starred](https://github.com/search?q=stars:%3E1&s=stars&type=Repositories)
 * [Most Forked](https://github.com/search?o=desc&q=stars:%3E1&s=forks&type=Repositories)
 
