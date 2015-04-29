@@ -13,7 +13,7 @@ We are **the Organization** under:
 ### Contents
 * [[Introduction]]
 * [[Repository]]
-* [[GiHub Pages]]
+* [[GitHub Pages]]
 * [[Using Jekyll]]
 * [[Site Audit]]
 
