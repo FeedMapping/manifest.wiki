@@ -54,6 +54,9 @@ A comprehensive list of competitors and best alternatives to GitHub (sorted Alph
 [Comparing](https://nudowdeployer.wordpress.com/2013/07/23/github-vs-bitbucket-2/) the the services only by cost is almost like comparing apples to oranges. Github charges you by the number of private repositories while the number of _users that can collaborate on these repositories is unlimited_. BitBucket charges by the number of users that are on your team or are collaborating on your projects, while _the number of repositories is unlimited_. For example, the Github “micro” plan allows you to create 5 private repositories and _unlimited collaborators_ for $7/m while the smallest plan on BitBucket allows 10 users to _unlimited private repositories_ for $10/m.
 
 ##Most popular repositories
+
+Programming language Go, initially developed at Google and was hosted on GitHub competitor [Mercurial](http://mercurial.selenic.com/), has just moved to GitHub. Go will join dozens of other Google projects already hosted on GitHub, including [Dart](https://github.com/dart-lang). It will also be following Microsoft’s decision earlier this week to open source its programming framework [.NET](https://github.com/Microsoft/dotnet) and host it on GitHub.
+
 Top trending repositories
 * [About today](https://github.com/trending)
 * [About this week](https://github.com/trending?l=lua&since=weekly)
