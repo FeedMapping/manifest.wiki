@@ -27,7 +27,7 @@ Here is what stated on Wiki:
 GitHub offers both paid plans for private repositories and free accounts, which are usually used to host open-source software projects. As of 2015, GitHub reports having over 9 million users and over 21.1 million repositories, making it the largest code hoster in the world.
 
 ###About
-Here is what GitHub stated about them selves:    
+Here is what GitHub said about them selves:    
 
 [_GitHub_](https://github.com/about) is the best place to share code with friends, co-workers, classmates, and complete strangers. Over eight million people use GitHub to build amazing things together.    
 
