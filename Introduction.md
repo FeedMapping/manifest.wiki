@@ -116,15 +116,17 @@ Therefore if you like to keep things simple and you prefer the command-line over
 
 Developers like Jekyll because we can write content like we write code:
 
-    Ability to write content in markdown or textile in your favorite text-editor.
-    Ability to write and preview your content via localhost.
-    No internet connection required.
-    Ability to publish via git.
-    Ability to host your blog on a static web-server.
-    Ability to host freely on GitHub Pages.
-    No database required.
+* Ability to write content in markdown or textile in your favorite text-editor.
+* Ability to write and preview your content via localhost.
+* No internet connection required.
+* Ability to publish via git.
+* Ability to host your blog on a static web-server.
+* Ability to host freely on GitHub Pages.
+* No database required.
 
-#How GitHub Pages & Jekyll Works
+#Site Audit
+Here we will discuss in deeper on how GitHub Pages & Jekyll Works.
+We will start to format the website directory in a way jekyll expects. Later set up our templates to work with our site's data in order to render it onto a given page.
 ```
 Heads up! The following is a complete but concise outline of exactly how 
 Jekyll works. Core concepts are introduced in rapid succession without 
@@ -139,7 +141,7 @@ Resources:
 * Jekyll [official website](http://jekyllrb.com/).
 * Jekyll's official [GitHub repository](https://github.com/jekyll/jekyll).
 * [Blogging like a hacker](http://tom.preston-werner.com/2008/11/17/blogging-like-a-hacker.html). Article by Tom Preston Werner on his Jekyll software.
-* Jekyll [lesson](http://jekyllbootstrap.com/lessons/jekyll-introduction.html)
+* Jekyll lesson: [1](http://jekyllbootstrap.com/lessons/jekyll-introduction.html), [2](http://code.tutsplus.com/articles/building-static-sites-with-jekyll--net-22211), [3](http://matthodan.com/2012/10/27/how-to-create-a-blog-with-jekyll.html), [4](http://www.smashingmagazine.com/2014/08/01/build-blog-jekyll-github-pages/), [5](https://github.com/met-office-lab/Lab-Info/wiki/Jekyll%20Guides)
 
 ***
 <table>
