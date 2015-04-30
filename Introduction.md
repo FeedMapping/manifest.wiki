@@ -4,7 +4,7 @@
       <th>[[:arrow_double_up:|https://github.com/hyip/info]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
-      <th>:arrow_backward: Intro</th>
+      <th>[[:arrow_backward:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
       <th>[[Next|Repository]] [[:arrow_forward:|Repository]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
@@ -102,7 +102,7 @@ Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for 
       <th>[[:arrow_double_up:|https://github.com/hyip/info]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
-      <th>:arrow_backward: Intro</th>
+      <th>[[:arrow_backward:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
       <th>[[Next|Repository]] [[:arrow_forward:|Repository]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
