@@ -15,7 +15,8 @@
 </table>
 
 #Repository
-[Hystory](https://github.com/hyipworld/hyipworld.github.io/commits/master)    
+<a href="https://github.com/hyipworld/hyipworld.github.io/commits/master" target="_blank">Hystory</a>
+   
 [1st Step](https://github.com/hyipworld/hyipworld.github.io/tree/60173e532ad9586d49f9610f6834bf59ea96e3dd): Put template from scratch.    
 [2nd Step](https://github.com/hyipworld/hyipworld.github.io/tree/dda1819235ea82c5c9b8e2dd4af3c7f14a700808): Initial Commit  
  
