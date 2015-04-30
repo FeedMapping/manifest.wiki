@@ -95,7 +95,7 @@ User Pages can be built by any user account with a verified email address. They 
 
 Both types of Pages are served over HTTP, not HTTPS. You shouldn't use them for sensitive transactions, like sending passwords or credit card numbers. Note that Pages are always publicly accessible when published, even if their repository is private.
 
-#Using Jekyll
+#What is Jekyll?
 [Jekyll](http://en.wikipedia.org/wiki/Jekyll_%28software%29) is an open source program, written in Ruby by Tom Preston-Werner, GitHub's co-founder. Jekyll is a simple, blog-aware, static site generator for personal, project, or organization sites. Instead of using databases, Jekyll takes the content, renders [Markdown](http://en.wikipedia.org/wiki/Markdown) or [Textile](http://en.wikipedia.org/wiki/Textile_(markup_language)) and [Liquid templates](http://en.wikipedia.org/w/index.php?title=Liquid_(template_engine)&action=edit&redlink=1), and produces a complete, static website ready to be served by Apache HTTP Server, Nginx or another web server. Jekyll is the engine behind GitHub Pages, a GitHub feature that allows users to host websites based on their GitHub repositories.
 
 Philosophy According to Jekyll's ["README" file](https://github.com/jekyll/jekyll/blob/master/README.markdown), it does what you tell it to do no more, no less. It doesn't try to outsmart users by making bold assumptions, nor does it burden them with needless complexity and configuration. Put simply, Jekyll gets out of your way and allows you to concentrate on what truly matters: your content.
