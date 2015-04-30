@@ -5,7 +5,7 @@
       <th>[[:arrow_up_small:|https://github.com/hyip/world/wiki]]</th>
       <th>[[:rewind:|https://github.com/hyip/info]] [[Prev|https://github.com/hyip/info]]</th>
       <th>:arrow_backward: Home</th>
-      <th>[[:repeat:|Home]] [[Reload|Home]]</th>
+      <th>[[:repeat:|Home]] [[Reload|Intro]]</th>
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
