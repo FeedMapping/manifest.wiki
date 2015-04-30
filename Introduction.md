@@ -49,14 +49,14 @@ Like GitHub, Bitbucket offers also both paid plans and free accounts. Comparing 
 
 #Repository
 
-[Repository](http://en.wikipedia.org/wiki/Repository) commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a [source control system](http://en.wiktionary.org/wiki/source_control), technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes. [Here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) are Good Resources for Learning Git and GitHub. 
-
-A repository is the most basic element of GitHub. They're easiest to imagine as a project's folder. A repository contains all of the project files (including documentation), and stores each file's revision history. Repositories can have multiple collaborators and can be either public or private. On GitHub, you can store all kinds of projects in repositories. 
-
+[Repository](http://en.wikipedia.org/wiki/Repository) commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a [source control system](http://en.wiktionary.org/wiki/source_control), technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes. 
 [Here](https://help.github.com/categories/repositories/) you will find articles about repositories including:
 *  [About Webhooks](https://help.github.com/articles/about-webhooks/)
 *  [Open source licensing](https://help.github.com/articles/open-source-licensing/)
 *  [Integrating JIRA with your projects](https://help.github.com/articles/integrating-jira-with-your-projects/)    
+
+A repository is the most basic element of GitHub. They're easiest to imagine as a project's folder. A repository contains all of the project files (including documentation), and stores each file's revision history. Repositories can have multiple collaborators and can be either public or private. On GitHub, you can store all kinds of projects in repositories. [Here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) are Good Resources for Learning Git and GitHub. 
+
     
 ##Most popular repositories
 
