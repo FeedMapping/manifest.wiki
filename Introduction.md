@@ -125,8 +125,9 @@ Developers like Jekyll because we can write content like we write code:
     No database required.
 
 #How GitHub Pages & Jekyll Works
+```
 Heads up! The following is a complete but concise outline of exactly how Jekyll works. Core concepts are introduced in rapid succession without code examples. This information is not intended to specifically teach you how to do anything, rather it is intended to give you the full picture relative to what is going on in Jekyll-world. Learning these core concepts should help you avoid common frustrations and ultimately help you better understand the code examples contained throughout Jekyll-Bootstrap.
-
+```
 Resources:
 * Jekyll [official website](http://jekyllrb.com/).
 * Jekyll's official [GitHub repository](https://github.com/jekyll/jekyll).
