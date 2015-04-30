@@ -125,7 +125,7 @@ Developers like Jekyll because we can write content like we write code:
 * No database required.
 
 #Site Audit
-Here we will discuss in deeper on how GitHub Pages & Jekyll Works.
+[[Here|Site Audit]] we will discuss in deeper on how GitHub Pages & Jekyll Works.
 We will start to format the website directory in a way jekyll expects. Later set up our templates to work with our site's data in order to render it onto a given page.
 ```
 Heads up! The following is a complete but concise outline of exactly how 
