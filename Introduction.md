@@ -124,6 +124,9 @@ Developers like Jekyll because we can write content like we write code:
     Ability to host freely on GitHub Pages.
     No database required.
 
+#How GitHub Pages & Jekyll Works
+
+
 
 Resources:
 * Jekyll [official website](http://jekyllrb.com/).
