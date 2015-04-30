@@ -14,6 +14,7 @@ We are **the Organization** under:
 * [[Introduction]]
 * [[Repository]]
     * [Git Book](https://github.com/hyipworld/progit/wiki)
+    * [GitHub Cheat Sheet](https://github.com/hyipworld/github-cheat-sheet/wiki/GitHub-Cheat-Sheet)
 * [[GitHub Pages]]
 * [[Using Jekyll]]
 * [[Site Audit]]
