@@ -72,7 +72,7 @@ Most Forked / Watched
 * [Most Starred](https://github.com/search?q=stars:%3E1&s=stars&type=Repositories)
 * [Most Forked](https://github.com/search?o=desc&q=stars:%3E1&s=forks&type=Repositories)
 
-##Repo on GitHub
+##Type of repositories
 There are 2 kind of repositories:
 * __Personal repositories__ . This repositories belong to user accounts, so after you've signed up for GitHub, you can [create your first repository!](https://help.github.com/articles/creating-a-new-repository/) 
 
