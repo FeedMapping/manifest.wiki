@@ -13,6 +13,7 @@ We are **the Organization** under:
 ### Contents
 * [[Introduction]]
 * [[Repository]]
+    * [Git Book](https://github.com/hyipworld/progit/wiki)
 * [[GitHub Pages]]
 * [[Using Jekyll]]
 * [[Site Audit]]
