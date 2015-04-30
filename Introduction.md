@@ -49,7 +49,13 @@ Like GitHub, Bitbucket offers also both paid plans and free accounts. Comparing 
 
 #Repository
 
-[Repository](http://en.wikipedia.org/wiki/Repository) commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a [source control system](http://en.wiktionary.org/wiki/source_control), technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes. 
+[Repository](http://en.wikipedia.org/wiki/Repository) commonly called as "repo" refers to a storage location, often for safety or preservation. Repository (in computing) would generally means a storage location for files, such as downloadable software packages, or files in a [source control system](http://en.wiktionary.org/wiki/source_control), technology that handles access to computer files containing source code so that several users can work on the files without interfering with each other's changes.
+
+Directory:   
+A folder used for storing multiple files.   
+Repository:   
+A directory where Git has been initialized to start version controlling your files.   
+ 
 [Here](https://help.github.com/categories/repositories/) you will find articles about repositories including:
 *  [Integrating JIRA with your projects](https://help.github.com/articles/integrating-jira-with-your-projects/)    
 *  [Open source licensing](https://help.github.com/articles/open-source-licensing/)
