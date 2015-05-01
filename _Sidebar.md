@@ -24,7 +24,7 @@ We are **the Organization** under:
 * [Forked Application List](%5BHOW-TO%5D-Installation)
 * [External Sources](%5BHOW-TO%5D-How-To-Blog)
 * [Online Test](%5BHOW-TO%5D-Pagination)
-* [Update](%5BHOW-TO%5D-Using-Nginx-with-Phile)
+* [Update](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#professional-development)
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
