@@ -15,8 +15,8 @@ We are **the Organization** under:
 * [[Repository]]
     * [Git Book](https://github.com/hyipworld/progit/wiki)
     * [GitHub Guide](https://guides.github.com/)
+    * [GitHub Training](https://education.github.com/guide)
     * [GitHub Cheat Sheet](https://github.com/hyipworld/github-cheat-sheet/wiki/GitHub-Cheat-Sheet)
-    * [GitHub Training Kit](https://github.com/github/training-kit)
     * [GitHub Developer](https://github.com/hyipworld/developer/wiki)
 * [[GitHub Pages]]
 * [[Using Jekyll]]
@@ -24,8 +24,8 @@ We are **the Organization** under:
 
 ### Library
 * [Forked Application List](%5BHOW-TO%5D-Installation)
-* [External Sources](%5BHOW-TO%5D-How-To-Blog)
-* [Online Test](%5BHOW-TO%5D-Pagination)
+* [Awesome Sources](https://github.com/jnv/lists)
+* [Download Book](http://e-books-pdf.com/computer/17643-introducing-github-a-non-technical-guide.html)
 * [Update](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#professional-development)
 
 ### Our Team
