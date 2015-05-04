@@ -25,10 +25,10 @@ We are **the Organization** under:
 ### Library
 * [GitHub Books](http://shop.oreilly.com/product/0636920033059.do) _(Link to Buy)_
 * [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) :sunglasses:_(Private Link)_
-* [Forked Application List](%5BHOW-TO%5D-Installation)
-* [Awesome Sources](https://github.com/jnv/lists)
 * [Free Programming Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-
 books.md#professional-development)
+* [Forked Application List](%5BHOW-TO%5D-Installation)
+* [Awesome Sources](https://github.com/jnv/lists)
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
