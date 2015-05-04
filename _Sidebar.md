@@ -23,12 +23,12 @@ We are **the Organization** under:
 * [[Site Audit]]
 
 ### Library
+* [Download GitHub Book](http://e-books-pdf.com/computer/17643-introducing-github-a-non-technical-guide.html)
+* [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) - Private Link
 * [Forked Application List](%5BHOW-TO%5D-Installation)
 * [Awesome Sources](https://github.com/jnv/lists)
-* [Download Book](http://e-books-pdf.com/computer/17643-introducing-github-a-non-technical-guide.html)
 * [Free Programming Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-
 books.md#professional-development)
-* [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) - Private Link
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
