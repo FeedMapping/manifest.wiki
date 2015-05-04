@@ -27,8 +27,8 @@ We are **the Organization** under:
 * [Awesome Sources](https://github.com/jnv/lists)
 * [Download Book](http://e-books-pdf.com/computer/17643-introducing-github-a-non-technical-guide.html)
 * [Free Programming Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-
-* [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) - Private Link
 books.md#professional-development)
+* [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) - Private Link
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
