@@ -24,7 +24,7 @@ We are **the Organization** under:
 
 ### Library
 * [Buy GitHub Books](http://shop.oreilly.com/product/0636920033059.do)
-* [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) (Private Link :sunglasses:)
+* [GitHub Book](https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0) :sunglasses:(Private Link )
 * [Forked Application List](%5BHOW-TO%5D-Installation)
 * [Awesome Sources](https://github.com/jnv/lists)
 * [Free Programming Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-
