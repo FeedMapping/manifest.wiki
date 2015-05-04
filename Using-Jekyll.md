@@ -299,6 +299,8 @@ $pageUrl = "https://uploads.github.com/repos/" . $this->owner . '/' . $this->rep
 ```
 Note: Ref is [*here*](http://stackoverflow.com/questions/22523750/upload-asset-to-github-with-php)
 
+##Github.js
+[Github.js](https://github.com/michael/github) provides a minimal higher-level wrapper around git's plumbing commands, exposing an API for manipulating GitHub repositories on the file level. It is being developed in the context of Prose, a content editor for GitHub.
 #Conclusion
 Having discussed in detail what we could do with [*jekyll*](http://en.wikipedia.org/wiki/Jekyll_%28software%29), the engine behind GitHub Pages, we came to the conclusion as mentioned below:
 * Having setup *jekyll* we can get our pages as dynamic by updating the parameters called [*front-matter*](https://help.github.com/articles/using-jekyll-with-pages/#frontmatter-is-required) in html pages e.g. `index.html` or `_layout/default.html`. 
