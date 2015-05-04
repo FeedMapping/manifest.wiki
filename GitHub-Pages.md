@@ -14,6 +14,13 @@
   </thead>
 </table>
 #GitHub Pages
+##Dependency versions    
+https://pages.github.com/versions/
+
+All dependencies are bundled within the [GitHub Pages Ruby gem](https://help.github.com/articles/using-jekyll-with-pages#installing-jekyll), or are available programmatically via [pages.github.com/versions.json](https://pages.github.com/versions.json)
+
+Current:
+
 
 
 
