@@ -40,7 +40,10 @@ Current json output (line separated):
 }
 ```
 
-
+##git-subtree techniques
+- [Deploying a subfolder](https://gist.github.com/cobyism/4730490#file-gh-pages-deploy-md)
+- [Publishing a project website](https://srackham.wordpress.com/2014/12/14/publishing-a-project-website-to-github-pages/)
+- [Deploying `git-subtree`](http://stevenclontz.com/blog/2014/05/08/git-subtree-push-for-deployment/) for [Yeoman Site](http://yeoman.io/learning/deployment.html)
 
 ***
 <table>
