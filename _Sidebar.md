@@ -17,7 +17,7 @@ We are **the Organization** under:
     * [GitHub Book](http://shop.oreilly.com/product/0636920033059.do)
     * [GitHub Cheat Sheet](https://github.com/hyipworld/github-cheat-sheet/wiki/GitHub-Cheat-Sheet)
     * [GitHub Training Kit](https://github.com/github/training-kit)
-    * [GitHub Developer](https://github.com/hyipworld/developer.github.com)
+    * [GitHub Developer](https://github.com/hyipworld/developer/wiki)
 * [[GitHub Pages]]
 * [[Using Jekyll]]
 * [[Site Audit]]
