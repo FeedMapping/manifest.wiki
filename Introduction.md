@@ -33,7 +33,7 @@ Here is what GitHub said about them selves:
 
 [_GitHub_](https://github.com/about) is the best place to share code with friends, co-workers, classmates, and complete strangers. Over eight million people use GitHub to build amazing things together.    
 
-With the collaborative features of GitHub.com, our desktop apps, and GitHub Enterprise, it has never been easier for individuals and teams to write better code, faster.    
+With the [collaborative features](https://github.com/features/) of GitHub.com, our [desktop apps](https://github.com/features/), and [GitHub Enterprise](https://enterprise.github.com/), it has never been easier for individuals and teams to write better code, faster.    
 
 Originally founded on October 1, 2007 and was launched in April 2008 by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett to simplify sharing code, GitHub has grown into the world's largest code host. 
 
