@@ -12,7 +12,7 @@ We are **the Organization** under:
 
 ### Contents
 * [[Introduction]]
-* [[Repository]]
+* [[Git & GitHub]]
     * [Git Book](https://github.com/hyipworld/progit/wiki)
     * [GitHub Guide](https://guides.github.com/)
     * [GitHub Training](https://education.github.com/guide)
