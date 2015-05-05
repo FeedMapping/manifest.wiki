@@ -6,7 +6,7 @@
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
       <th>[[:arrow_backward:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
-      <th>[[Next|Repository]] [[:arrow_forward:|Repository]]</th>
+      <th>[[Next|Git & GitHub]] [[:arrow_forward:|Git & GitHub]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
@@ -166,7 +166,7 @@ throughout Jekyll-Bootstrap.
       <th>[[:rewind:|Home]] [[Prev|Home]]</th>
       <th>[[:arrow_backward:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
-      <th>[[Next|Repository]] [[:arrow_forward:|Repository]]</th>
+      <th>[[Next|Git & GitHub]] [[:arrow_forward:|Git & GitHub]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Introduction]]</th>
