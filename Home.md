@@ -27,7 +27,7 @@ We are **the Organization** under:
 
 ### Contents
 * [[Introduction]]
-* [[Repository]]
+* [[Git & GitHub]]
 * [[GitHub Pages]]
 * [[Using Jekyll]]
 * [[Site Audit]]
