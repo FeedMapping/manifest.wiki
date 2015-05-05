@@ -5,7 +5,7 @@
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:arrow_backward:|Introduction]] [[Prev|Introduction]]<</th>
-      <th>[[:repeat:|Repository]] [[Reload|Repository]]</th>
+      <th>[[:repeat:|Git & GitHub]] [[Reload|Git & GitHub]]</th>
       <th>[[Next|GitHub Pages]] [[:arrow_forward:|GitHub Pages]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
@@ -33,7 +33,7 @@
       <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:arrow_backward:|Introduction]] [[Prev|Introduction]]<</th>
-      <th>[[:repeat:|Repository]] [[Reload|Repository]]</th>
+      <th>[[:repeat:|Git & GitHub]] [[Reload|Git & GitHub]]</th>
       <th>[[Next|GitHub Pages]] [[:arrow_forward:|GitHub Pages]]</th>
       <th>[[Last|Site Audit]] [[:fast_forward:|Site Audit]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info/wiki/Introduction]]</th>
