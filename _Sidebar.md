@@ -13,11 +13,11 @@ We are **the Organization** under:
 ### Contents
 * [[Introduction]]
 * [[Git & GitHub]]
-    * [Git Book](https://github.com/hyipworld/progit/wiki)
+    * [Git Book](https://github.com/hyipworld/progit-book/wiki)
     * [GitHub Guide](https://guides.github.com/)
     * [GitHub Training](https://education.github.com/guide)
     * [GitHub Cheat Sheet](https://github.com/hyipworld/github-cheat-sheet/wiki/GitHub-Cheat-Sheet)
-    * [GitHub Developer](https://github.com/hyipworld/developer/wiki)
+    * [GitHub Developer](https://github.com/hyipworld/github-developer/wiki)
 * [[GitHub Pages]]
 * [[Using Jekyll]]
 * [[Site Audit]]
