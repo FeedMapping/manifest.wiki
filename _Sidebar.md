@@ -14,6 +14,7 @@ We are **the Organization** under:
 * [[Introduction]]
 * [[Git & GitHub]]
     * [Git Book](https://github.com/hyipworld/progit-book/wiki)
+    * [GitHub Book](https://github.com/hyipworld/hyipworld.github.io/wiki/GitHub-Book)
     * [GitHub Guide](https://guides.github.com/)
     * [GitHub Training](https://education.github.com/guide)
     * [GitHub Cheat Sheet](https://github.com/hyipworld/github-cheat-sheet/wiki)
