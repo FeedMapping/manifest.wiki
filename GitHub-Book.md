@@ -1,3 +1,11 @@
+#GitHub Book
+##Who This Book Is For
+If you are working with developers on a software project, this book is for you,whether you are a:•Business stakeholder who wants to have a sense of how your project is going•Product or project manager who needs to ensure that software is delivered ontime and within budget•Designer who needs to deliver anything from mockups to HTML/CSS for aproject•Copywriter who’s adding marketing copy or other content to a site or an app•Lawyer who’s reviewing the legal implications of a project or writing the termsand conditions or privacy policy•Team member who needs to review, comment on, and/or contribute to theproject•Developer who is new to using GitHub and wants to learn how to collaborateusing GitHub in a teamIf you need to view the progress of a piece of software while it’s being developed, ifyou would like to be able to comment on the progress, and if you’d like to have theoption of contributing changes to the project, this book will show you how to effec‐tively collaborate with a software development team by using GitHub.
+
+##Who This Book Is Not For
+This book is designed to teach the core skills required to collaborate effectively usingGitHub. If you are already familiar with forking, cloning, and using feature branchesand pull requests for collaboration, you probably won’t learn that much.Equally, if you are looking for an in-depth introduction to the Git version control sys‐tem, this is not the book that you are looking for. This book covers just enough Git todo the job of introducing GitHub, but it’s not a comprehensive introduction to Git.For that you should read the excellent Version Control with Git by Jon Loeliger andMatthew McCullough (O’Reilly, 2012).
+
+##Contents
 1. Introduction................................................................ 1
 
     What Is Git? 1    
