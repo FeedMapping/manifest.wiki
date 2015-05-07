@@ -1,5 +1,5 @@
 #GitHub Book
-Title: Introducing GitHub A Non-Technical Guide    
+Title: **Introducing GitHub A Non-Technical Guide**    
 By Peter Bell, Brent Beer    
 Publisher: [O'Reilly Media](http://shop.oreilly.com/product/0636920033059.do)    
 Final Release Date: November 2014    
