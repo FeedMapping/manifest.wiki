@@ -7,8 +7,8 @@ Pages: 142
 
 ##Who This Book Is For
 If you are working with developers on a software project, this book is for you,whether you are a:
-    -Business stakeholder who wants to have a sense of how your project is going    
--Product or project manager who needs to ensure that software is delivered ontime and within budget    
+* Business stakeholder who wants to have a sense of how your project is going    
+* Product or project manager who needs to ensure that software is delivered ontime and within budget    
 -Designer who needs to deliver anything from mockups to HTML/CSS for a project    
 -Copywriter who’s adding marketing copy or other content to a site or an app    
 -Lawyer who’s reviewing the legal implications of a project or writing the terms and conditions or privacy policy    
