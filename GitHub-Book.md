@@ -112,3 +112,7 @@ Configuring Command-Line Tools in GitHub for Windows 118
 7. Next Steps............................................................... 121
 
 Index....................................................................... 123
+
+##Partial Quotes
+
+Below are some cases taken from the book that considered necessary to be mentioned here as they will be a part of the following discussion on this documentation.
