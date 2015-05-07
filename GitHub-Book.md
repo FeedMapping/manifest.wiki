@@ -1,6 +1,5 @@
 #GitHub Book
-Introducing GitHub    
-A Non-Technical Guide    
+Title: Introducing GitHub A Non-Technical Guide    
 By Peter Bell, Brent Beer    
 Publisher: [O'Reilly Media](http://shop.oreilly.com/product/0636920033059.do)    
 Final Release Date: November 2014    
@@ -8,13 +7,13 @@ Pages: 142
 
 ##Who This Book Is For
 If you are working with developers on a software project, this book is for you,whether you are a:
-•Business stakeholder who wants to have a sense of how your project is going    
-•Product or project manager who needs to ensure that software is delivered ontime and within budget    
-•Designer who needs to deliver anything from mockups to HTML/CSS for a project    
-•Copywriter who’s adding marketing copy or other content to a site or an app    
-•Lawyer who’s reviewing the legal implications of a project or writing the terms and conditions or privacy policy    
-•Team member who needs to review, comment on, and/or contribute to theproject    
-•Developer who is new to using GitHub and wants to learn how to collaborate using GitHub in a team 
+-Business stakeholder who wants to have a sense of how your project is going    
+-Product or project manager who needs to ensure that software is delivered ontime and within budget    
+-Designer who needs to deliver anything from mockups to HTML/CSS for a project    
+-Copywriter who’s adding marketing copy or other content to a site or an app    
+-Lawyer who’s reviewing the legal implications of a project or writing the terms and conditions or privacy policy    
+-Team member who needs to review, comment on, and/or contribute to theproject    
+-Developer who is new to using GitHub and wants to learn how to collaborate using GitHub in a team 
 
 If you need to view the progress of a piece of software while it’s being developed, ifyou would like to be able to comment on the progress, and if you’d like to have theoption of contributing changes to the project, this book will show you how to effec‐tively collaborate with a software development team by using GitHub.
 
