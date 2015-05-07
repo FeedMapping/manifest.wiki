@@ -115,4 +115,4 @@ Index....................................................................... 123
 
 ##Partial Quotes
 
-Below are some cases taken from the book that considered necessary to be mentioned here as they will be a part of the following discussion on this documentation.
+Below are some cases taken from the book that considered as necessary to be mentioned here as they will be a part of the following discussion on this documentation.
