@@ -25,7 +25,7 @@ We are **the Organization** under:
 
 ### Library
 * <a href=https://drive.google.com/open?id=0B6MHVdGIg1wXcnM4Uk1oTVZJS0E&authuser=0 target=_blank>GitHub Book</a> _(Private Link)_ :sunglasses:
-* [GitHub Book](http://shop.oreilly.com/product/0636920033059.do) _(Link to Buy)_
+* <a href=http://shop.oreilly.com/product/0636920033059.do target=_blank>GitHub Book</a> _(Link to Buy)_
 * [Free Programming Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-
 books.md#professional-development)
 * [Forked Application List](%5BHOW-TO%5D-Installation)
