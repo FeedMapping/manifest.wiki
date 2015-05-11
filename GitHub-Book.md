@@ -116,7 +116,8 @@ Index....................................................................... 123
 ##Partial Quotes
 
 Below are some quotes taken from the book that considered as necessary to be mentioned here as they will be a part of the discussed cases on this project documentation.
-###Why Use Git?
+### Chapter 1. Introduction
+####Why Use Git?
 Even if you’re working on your own, if you are editing text files, there are a number of
 benefits to using Git. Those benefits include the following:
 * The ability to undo changes
@@ -129,7 +130,7 @@ Working on a team, you get an even wider range of benefits when using Git to kee
 * The ability to resolve conflicts
 * Independent streams of history
 
-###Why Use GitHub?
+####Why Use GitHub?
 GitHub is much more than just a place to store your Git repositories. It provides a
 number of additional benefits, including the ability to do the following:
 * Document requirements
@@ -137,7 +138,7 @@ number of additional benefits, including the ability to do the following:
 * Review work in progress
 * See team progress
 
-###Key Concepts
+####Key Concepts
 There are a number of key concepts that you’ll need to understand to work effectively
 with Git and GitHub. Here is a list of some of the most common terms with a short
 description of each and an example of how they might be used in conversation:
