@@ -160,13 +160,9 @@ description of each and an example of how they might be used in conversation:
 
 ### Chapter 2. Viewing
 ####Viewing Pull Requests
-Pull requests give you a sense of the current work in progress. Looking at the pull requests is a great way to get a sense of what people are working on now and the current state of play of each of those changes—whether bug fixes or proposed features.
+Pull requests give you a sense of the current work in progress. Looking at the pull requests is a great way to get a sense of what people are working on now and the current state of play of each of those changes whether bug fixes or proposed features.
 ####Viewing Issues
-While pull requests give you a sense of the current bug fixes and features being
-worked on, issues can give you a wider sense of the outstanding work that still needs
-to be done on a project. Pull requests are often linked to an issue, but there will usu‐
-ally also be issues that nobody has started working on yet, so they don’t yet have a pull
-request.
+While pull requests give you a sense of the current bug fixes and features being worked on, issues can give you a wider sense of the outstanding work that still needs to be done on a project. Pull requests are often linked to an issue, but there will usually also be issues that nobody has started working on yet, so they don’t yet have a pull request.
 ####Viewing the Pulse
 The pulse is a great way to get a sense for the recent activity on a project. You can customize the pulse to be for the last day, three days, week, or month. The pulse starts with an overview of the number of pull requests that have been merged (completed) and proposed (added). It also shows how many issues were
 closed or opened. It’s important to understand that when the pulse refers to the number of active pull requests and issues, this is not the outstanding number of each but rather the number of requests and issues that have been started and finished in the time period you selected.
@@ -176,3 +172,24 @@ While the pulse gives you a summary of recent activity, the graph pages allow yo
 The punch card graph displays a circle for every hour of every day in the week. The diameters of the circles are a function of the percentage of the commits for the project made during that hour on that day. The bigger the circle, the more of your project commits have been made at that time. Again, this a great way to get insight into the times when your team is most productive.
 #####The Traffic Graph
 The traffic graph shows you the number of views and unique visitors over time, lists the sites that people are linking from, and highlights the most popular content on your GitHub project site. It can be a great way to get a sense of the popularity for open source projects.
+
+### Chapter 3. Editing
+####Contributing via a Fork
+If you want to contribute directly to a project, you either need to own it or have been added to it as a collaborator. If you want to contribute to a project that you don’t own and are not a collaborator on, you’ll need to make a copy of it on GitHub under your user account. Once you’ve forked the repo, you can make any changes you want to your fork (copy). 
+####Creating a Pull Request
+Anyone can fork any public project, and the project owner wouldn’t want just anyone editing all of their files. However, sometimes it’s great to allow other people to propose changes to a project. This allows
+a large number of people to easily contribute to an open source project or a smaller team to work together on an internal project. That is what pull requests are for.
+####Renaming or Moving a File
+Often you want to rename a file or move it from one folder to another. As far as Git and GitHub are oncerned, both are the same process: you’re changing the full name for the file, and optionally including the name of its folder.
+####Working with Folders
+It is important to understand how Git thinks about folders—it doesn’t! Git is concerned only with files. As far as it is concerned, folders are simply a place to store those files. Because of that, there is no way to add a folder to a project unless it includes at least one file. Sometimes this is a problem. For example, in many software projects there needs to be a /build folder where automatically generated files will be saved when compiling the software. With some systems, if you don’t have such a folder, you’ll be unable to
+use the project.
+#####Creating a Folder
+A common pattern that has emerged is to create an empty file called `.gitkeep` in any folder that you need to create but that doesn’t really need to have any files. It seems a bit strange, but it works well and it is a well-understood convention, so if you ever need to create a folder, just create a `.gitkeep` file.
+#####Renaming a Folder
+There is no way you can just rename a folder on GitHub. You’d have to rename each of the files in the
+folder one at a time to move them to the new folder.
+####The Limits of Editing on GitHub
+We have just run into one of the limitations of editing on GitHub. Originally GitHub was designed to allow developers to share their Git repositories with each other. Developers would make changes to their projects locally on their laptops, save those changes in Git, and then push the results to GitHub. Now that more and more non technical people are collaborating via GitHub, it’s possible to do much of your editing right on the site, but there are a number of things that you can’t do via the web-based interface. Currently, GitHub doesn’t allow you to rename folders or to make any other changes to more than one file in a single commit. It also doesn’t give you the power of Git to rewrite history, and it doesn’t allow you to resolve conflicts online, so if there is a pull request that conflicts with another change, someone is going to have to download
+(clone) a copy of the repo, fix the changes, and push them back up to GitHub. If you want to learn the basics of working with Git locally, check out the instructions in Chapter 6 for getting started with GitHub for Mac or Windows. For now, though, we’re going to look at how to collaborate effectively with your team using GitHub.
+###CHAPTER 4 Collaboration
