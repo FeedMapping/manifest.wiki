@@ -160,7 +160,7 @@ description of each and an example of how they might be used in conversation:
 * Fork
 
 ### Chapter 2. Viewing
-In this chapter we’ll look at how you can view the state of a project to see what’s going on. We’ll use the popular <a href=http://getbootstrap.com/ target=_blank>Bootstrap open source project</a> as an example. Bootstrap is a project that allows developers to quickly develop attractive web applications. Go to the <a href=https://github.com/twbs/bootstrap>project page on GitHub</a>.
+In this chapter we’ll look at how you can view the state of a project to see what’s going on. We’ll use the popular <a href=http://getbootstrap.com/ target=_blank>Bootstrap open source project</a> as an example. Bootstrap is a project that allows developers to quickly develop attractive web applications. Go to the <a href=https://github.com/twbs/bootstrap target=_blank>project page on GitHub</a>.
 ####Viewing Pull Requests
 Pull requests give you a sense of the current work in progress. Looking at the pull requests is a great way to get a sense of what people are working on now and the current state of play of each of those changes whether bug fixes or proposed features.
 ####Viewing Issues
