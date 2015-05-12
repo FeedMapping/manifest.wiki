@@ -118,6 +118,7 @@ Index....................................................................... 123
 Below are some quotes taken from the book that considered as necessary to be mentioned here as they will be a part of the discussed cases on this project documentation.
 
 ### Chapter 1. Introduction
+In this chapter we’ll start by introducing Git and GitHub. What are they, what is the difference between them, and why would you want to use them? We’ll then introduce some other common terms that you’ll often hear mentioned when people are discussing GitHub. That way you’ll be able to understand and participate in discussions about your projects more easily.
 ####Why Use Git?
 Even if you’re working on your own, if you are editing text files, there are a number of
 benefits to using Git. Those benefits include the following:
@@ -159,6 +160,7 @@ description of each and an example of how they might be used in conversation:
 * Fork
 
 ### Chapter 2. Viewing
+In this chapter we’ll look at how you can view the state of a project to see what’s going on. We’ll use the popular [Bootstrap open source project](http://getbootstrap.com/) as an example. Bootstrap is a project that allows developers to quickly develop attractive web applications. Go to the [project page on GitHub](https://github.com/twbs/bootstrap).
 ####Viewing Pull Requests
 Pull requests give you a sense of the current work in progress. Looking at the pull requests is a great way to get a sense of what people are working on now and the current state of play of each of those changes whether bug fixes or proposed features.
 ####Viewing Issues
@@ -174,6 +176,7 @@ The punch card graph displays a circle for every hour of every day in the week. 
 The traffic graph shows you the number of views and unique visitors over time, lists the sites that people are linking from, and highlights the most popular content on your GitHub project site. It can be a great way to get a sense of the popularity for open source projects.
 
 ### Chapter 3. Editing
+In this chapter we’ll look at how you can contribute to a project. We’ll start by looking at how to contribute to a project that you don’t have permission to push to by creating a fork and a pull request. We’ll then look at how you can add, edit, rename, or delete a file directly on GitHub. We’ll also look at how to work with directories on GitHub, and finally we’ll discuss what to do when you want to make multiple changes as part of a single commit.
 ####Contributing via a Fork
 If you want to contribute directly to a project, you either need to own it or have been added to it as a collaborator. If you want to contribute to a project that you don’t own and are not a collaborator on, you’ll need to make a copy of it on GitHub under your user account. Once you’ve forked the repo, you can make any changes you want to your fork (copy). 
 ####Creating a Pull Request
@@ -192,4 +195,6 @@ folder one at a time to move them to the new folder.
 ####The Limits of Editing on GitHub
 We have just run into one of the limitations of editing on GitHub. Originally GitHub was designed to allow developers to share their Git repositories with each other. Developers would make changes to their projects locally on their laptops, save those changes in Git, and then push the results to GitHub. Now that more and more non technical people are collaborating via GitHub, it’s possible to do much of your editing right on the site, but there are a number of things that you can’t do via the web-based interface. Currently, GitHub doesn’t allow you to rename folders or to make any other changes to more than one file in a single commit. It also doesn’t give you the power of Git to rewrite history, and it doesn’t allow you to resolve conflicts online, so if there is a pull request that conflicts with another change, someone is going to have to download
 (clone) a copy of the repo, fix the changes, and push them back up to GitHub. If you want to learn the basics of working with Git locally, check out the instructions in Chapter 6 for getting started with GitHub for Mac or Windows. For now, though, we’re going to look at how to collaborate effectively with your team using GitHub.
-###CHAPTER 4 Collaboration
+### Chapter 4. Collaboration
+In this chapter we’ll start by looking at how to collaborate directly on a single repository—without using forks. We’ll then take some time to look more deeply into collaborating using pull requests, issues, and GitHub pages. 
+While forks are a good way to accept contributions from people you don’t work with regularly, they are a bit too cumbersome for everyday use in a team that is working together closely. Because of this, you’re probably going to want to collaborate directly on a single repository. However, it’s still important to use branches and pull requests to keep your work separate.
