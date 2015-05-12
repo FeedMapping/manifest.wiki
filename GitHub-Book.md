@@ -116,6 +116,7 @@ Index....................................................................... 123
 ##Partial Quotes
 
 Below are some quotes taken from the book that considered as necessary to be mentioned here as they will be a part of the discussed cases on this project documentation.
+
 ### Chapter 1. Introduction
 ####Why Use Git?
 Even if you’re working on your own, if you are editing text files, there are a number of
@@ -156,3 +157,22 @@ description of each and an example of how they might be used in conversation:
 * Wiki
 * Clone
 * Fork
+
+### Chapter 2. Viewing
+####Viewing Pull Requests
+Pull requests give you a sense of the current work in progress. Looking at the pull requests is a great way to get a sense of what people are working on now and the current state of play of each of those changes—whether bug fixes or proposed features.
+####Viewing Issues
+While pull requests give you a sense of the current bug fixes and features being
+worked on, issues can give you a wider sense of the outstanding work that still needs
+to be done on a project. Pull requests are often linked to an issue, but there will usu‐
+ally also be issues that nobody has started working on yet, so they don’t yet have a pull
+request.
+####Viewing the Pulse
+The pulse is a great way to get a sense for the recent activity on a project. You can customize the pulse to be for the last day, three days, week, or month. The pulse starts with an overview of the number of pull requests that have been merged (completed) and proposed (added). It also shows how many issues were
+closed or opened. It’s important to understand that when the pulse refers to the number of active pull requests and issues, this is not the outstanding number of each but rather the number of requests and issues that have been started and finished in the time period you selected.
+####Viewing GitHub Graphs
+While the pulse gives you a summary of recent activity, the graph pages allow you to get a sense of the work that has been done on a project over a longer period of time.
+#####The Punch Card Graph
+The punch card graph displays a circle for every hour of every day in the week. The diameters of the circles are a function of the percentage of the commits for the project made during that hour on that day. The bigger the circle, the more of your project commits have been made at that time. Again, this a great way to get insight into the times when your team is most productive.
+#####The Traffic Graph
+The traffic graph shows you the number of views and unique visitors over time, lists the sites that people are linking from, and highlights the most popular content on your GitHub project site. It can be a great way to get a sense of the popularity for open source projects.
