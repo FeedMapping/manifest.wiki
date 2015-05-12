@@ -192,7 +192,7 @@ A common pattern that has emerged is to create an empty file called `.gitkeep` i
 ####Renaming a Folder
 There is no way you can just rename a folder on GitHub. You’d have to rename each of the files in the
 folder one at a time to move them to the new folder.
-##The Limits of Editing on GitHub
+###The Limits of Editing on GitHub
 We have just run into one of the limitations of editing on GitHub. Originally GitHub was designed to allow developers to share their Git repositories with each other. Developers would make changes to their projects locally on their laptops, save those changes in Git, and then push the results to GitHub. Now that more and more non technical people are collaborating via GitHub, it’s possible to do much of your editing right on the site, but there are a number of things that you can’t do via the web-based interface. Currently, GitHub doesn’t allow you to rename folders or to make any other changes to more than one file in a single commit. It also doesn’t give you the power of Git to rewrite history, and it doesn’t allow you to resolve conflicts online, so if there is a pull request that conflicts with another change, someone is going to have to download
 (clone) a copy of the repo, fix the changes, and push them back up to GitHub. If you want to learn the basics of working with Git locally, check out the instructions in Chapter 6 for getting started with GitHub for Mac or Windows. For now, though, we’re going to look at how to collaborate effectively with your team using GitHub.
 ##Chapter 4. Collaboration
