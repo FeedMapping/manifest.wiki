@@ -22,8 +22,8 @@ Since the page is online so the thing to be in our is how easily people find our
 
 So it should be OK when we try put the word 'search engine friendly' on a search engine. You can try the same, we can find the following guidelines on the result that is taken in to the consideration:
 
-* [The Basics of SEO Friendly Design and Development ](https://moz.com/beginners-guide-to-seo/basics-of-search-engine-friendly-design-and-development)
-* [Steps to a Google-friendly site](https://support.google.com/webmasters/answer/40349?hl=en)
+* [The Basics of SEO Friendly Design and Development ](https://moz.com/beginners-guide-to-seo/basics-of-search-engine-friendly-design-and-development) - Moz.com
+* [Steps to a Google-friendly site](https://support.google.com/webmasters/answer/40349?hl=en) - Google.com
 
 In general building the online page can be summarized in to 5 steps as below:
 
