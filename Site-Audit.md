@@ -16,7 +16,7 @@
 
 #Site audit
 
-Here we are going to make a starting step to build our page. On this step, the first thing to do befero we do is that need to be assured is that we are going the right way. Here then we need to find a right way how to start.
+Here we are going to make a starting step to build our page. On this step, the first thing to do before we start is that need to be assured is that we are going the right way. Here then we need to find a right way how to start.
 
 Since the page is online so the thing to be in our is how easily people find our site. Since people are searching what their interest trough a search engine then the sentence shall be: **How friendly our site with internet?**
 
