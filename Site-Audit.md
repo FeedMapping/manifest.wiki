@@ -16,6 +16,8 @@
 
 #Site audit
 
+##How to Start
+
 Here we are going to make a starting step to build our page. On this step, the first thing to do before we start is that need to be assured is that we are going the right way. Here then we need to find a right way how to start.
 
 Since the page is online so the thing to be in our priority is how easily people find our site. Since people are searching what their interest trough a search engine then the sentence shall be: **How friendly our site with internet?**
@@ -33,12 +35,25 @@ Then the further step is try to read them one by one. Take a time, no need to be
 Fine! OK let try to read again. This time try to summarized **not to what are the different but to what are the same** of each guideline they bring to us. Thanks God! Finally we can find them. Here is in general building search friendly page can be summarized in to 5 steps as below:
 
 1. Research your keywords
-2. Optimize your pages' content
+2. Optimize your pages content
 3. Shape up your website structure
 4. Get links pointing to your website
 5. Estimate your progress
 
 Might be these items are different with your summary. Means the guidelines make us thing different. Never mind. Show must go on.. Take whatever you like. We will take ours of course.
+
+##Keywords Research
+
+##Optimize Pages Content
+* [The 2015 SEO Checklist](http://www.clickminded.com/seo-checklist/)
+* [Local SEO Cchecklist](http://localseochecklist.org/)
+* [On-Page SEO: Anatomy of a Perfectly Optimized Page](http://backlinko.com/on-page-seo) - backlinko.com
+* [Technical Site Audit Checklist: 2015 Edition ](https://moz.com/blog/technical-site-audit-for-2015)
+
+##Shape up Website Structure
+
+##Progress Estimation
+
 
 ***
 Axandra Search Engine Facts <facts@facts.axandra.com>    
