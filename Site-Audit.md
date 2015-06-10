@@ -16,12 +16,14 @@
 
 #Site audit
 
-Here we are going to make a starting step to build our page. Since the page is online then 
+Here we are going to make a starting step to build our page. On this step, the first thing to do befero we do is that need to be assured is that we are going the right way. Here then we need to find a right way how to start.
 
-the following guidelines are taken in to the consideration:
+Since the page is online so the thing to be in our is how easily people find our site. Since people are searching what their interest trough a search engine then the sentence shall be: **How friendly our site with internet?**
 
+So it should be OK when we try put the word 'search engine friendly' on a search engine. You can try the same, we can find the following guidelines on the result that is taken in to the consideration:
+
+* [The Basics of SEO Friendly Design and Development ](https://moz.com/beginners-guide-to-seo/basics-of-search-engine-friendly-design-and-development)
 * [Steps to a Google-friendly site](https://support.google.com/webmasters/answer/40349?hl=en)
-* [Beginners Guide to SEO](https://moz.com/beginners-guide-to-seo)
 
 In general building the online page can be summarized in to 5 steps as below:
 
