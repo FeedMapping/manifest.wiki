@@ -16,6 +16,15 @@
 
 #Site audit
 
+Here we are going to make a starting step to build our page. Since the page is online then 
+
+the following guidelines are taken in to the consideration:
+
+* [Steps to a Google-friendly site](https://support.google.com/webmasters/answer/40349?hl=en)
+* [Beginners Guide to SEO](https://moz.com/beginners-guide-to-seo)
+
+In general building the online page can be summarized in to 5 steps as below:
+
 1. Research your keywords
 2. Optimize your pages' content
 3. Shape up your website structure
