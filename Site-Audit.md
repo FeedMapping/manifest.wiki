@@ -28,13 +28,17 @@ So it should be OK when we try put the word 'search engine friendly' on a search
 * [Search engine optimization](http://en.wikipedia.org/wiki/Search_engine_optimization) - Wikipedia.org
 * [Search Engine Optimized vs. Search Engine Friendly]() - SearchEngineWatch.com
 
-In general building the online page can be summarized in to 5 steps as below:
+Then the further step is try to read them one by one. Take a time, no need to be hurry. Uuups.. different page got different way. What to do? What to choose? Again the thing to consider is that they are on the top of result means their page is proofed as a search friendly ones. 
+
+Fine! OK let try to read again. This time try to summarized **not to what are the different but to what are the same** of each guideline they bring to us. Thanks God! Finally we can find them. Here is in general building search friendly page can be summarized in to 5 steps as below:
 
 1. Research your keywords
 2. Optimize your pages' content
 3. Shape up your website structure
 4. Get links pointing to your website
 5. Estimate your progress
+
+Might be these items are different with your summary. Means the guidelines make us thing different. Never mind. Show must go on.. Take whatever you like. We will take ours of course.
 
 ***
 Axandra Search Engine Facts <facts@facts.axandra.com>    
