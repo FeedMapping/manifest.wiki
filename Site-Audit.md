@@ -18,7 +18,7 @@
 
 Here we are going to make a starting step to build our page. On this step, the first thing to do before we start is that need to be assured is that we are going the right way. Here then we need to find a right way how to start.
 
-Since the page is online so the thing to be in our is how easily people find our site. Since people are searching what their interest trough a search engine then the sentence shall be: **How friendly our site with internet?**
+Since the page is online so the thing to be in our priority is how easily people find our site. Since people are searching what their interest trough a search engine then the sentence shall be: **How friendly our site with internet?**
 
 So it should be OK when we try put the word 'search engine friendly' on a search engine. You can try the same, we can find some guidelines on the result. Just take some of them say 5 only:
 
