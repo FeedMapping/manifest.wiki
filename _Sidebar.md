@@ -6,8 +6,8 @@ We are **the Organization** under:
 ## Navigation
 * [Home](https://github.com/hyip)
 * [Project Info](https://github.com/hyip/info)
-* [Project Info](https://github.com/hyip/info)
 * [Our Main Site](http://hyip.world/)
+* [Our Organization](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
 * [Document Repository](https://github.com/hyipworld/hyipworld.github.io/wiki)
 
