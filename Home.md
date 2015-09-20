@@ -23,7 +23,7 @@ We are **the Organization** under:
 * [Project Info](https://github.com/hyip/info)
 * [Our Main Site](http://hyip.world/)
 * [Our Main Blog](https://tophyipmonitor.wordpress.com/)
-* [Our Organization](https://github.com/hyipworld)
+* [Our Repositories](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
 * [Document Repository](https://github.com/hyipworld/hyipworld.github.io/wiki)
 
