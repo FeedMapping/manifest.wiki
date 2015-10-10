@@ -6,6 +6,7 @@ We are **the Organization** under:
 ## Navigation
 * [Home](https://github.com/hyip)
 * [Project Info](https://github.com/hyip/info)
+* [Project Map](https://github.com/hyip/info/wiki/maps)
 * [Our Main Site](http://hyip.world/)
 * [Our Main Blog](https://tophyipmonitor.wordpress.com/)
 * [Our Repositories](https://github.com/hyipworld)
