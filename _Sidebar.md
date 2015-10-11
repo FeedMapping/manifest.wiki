@@ -42,4 +42,4 @@ books.md#professional-development)
 
 ###Mapping
 You are currently here :point_down:         
-[![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/hyip/info/wiki/%5BMapping%5D-Overall)    
+[![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/hyip/info/wiki/maps)    
