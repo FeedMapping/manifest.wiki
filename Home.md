@@ -20,9 +20,13 @@ We are **the Organization** under:
 [![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)    
 ## Navigation
 * [Home](https://github.com/hyip)
+* [Concept](https://github.com/hyip/info/wiki/Mapping)
+* [About Us](https://about.me/hyipmonitor)
 * [Project Info](https://github.com/hyip/info)
+* [Project Map](https://github.com/hyip/info/wiki/maps)
 * [Our Main Site](http://hyip.world/)
 * [Our Main Blog](https://tophyipmonitor.wordpress.com/)
+* [Our Hyip Rating](http://all.hyip.world/)
 * [Our Repositories](https://github.com/hyipworld)
 * [Current Repository](https://github.com/hyipworld/hyipworld.github.io)
 * [Document Repository](https://github.com/hyipworld/hyipworld.github.io/wiki)
