@@ -1,6 +1,11 @@
 <table>
   <thead>
     <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/8466209?v=3&s=20" class="avatar">|https://github.com/hyip]]</td><td colspan="8">This [[wiki|https://github.com/hyipworld/hyipworld.github.io/wiki]] is courtesy of <strong>[[The HYIP Project|https://github.com/hyip]]</strong>. Find them all on <strong>[[The Project Map|https://github.com/hyip/info/wiki/maps#project-map]]</strong>.</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyip/world/wiki]]</th>
       <th>[[:rewind:|https://github.com/hyip/info]] [[Prev|https://github.com/hyip/info]]</th>
@@ -11,7 +16,7 @@
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Home]]</th>
     </tr>
-  </thead>
+  </tbody>
 </table>
 ## Hyipworld
 You are browsing **our wiki**:    
@@ -56,6 +61,11 @@ You are currently here (see the black color box) :point_down:
 <table>
   <thead>
     <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/8466209?v=3&s=20" class="avatar">|https://github.com/hyip]]</td><td colspan="8">This [[wiki|https://github.com/hyipworld/hyipworld.github.io/wiki]] is courtesy of <strong>[[The HYIP Project|https://github.com/hyip]]</strong>. Find them all on <strong>[[The Project Map|https://github.com/hyip/info/wiki/maps#project-map]]</strong>.</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
       <th>[[:arrow_double_up:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyip/world/wiki]]</th>
       <th>[[:rewind:|https://github.com/hyip/info]] [[Prev|https://github.com/hyip/info]]</th>
@@ -66,5 +76,5 @@ You are currently here (see the black color box) :point_down:
       <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipmonitor/hyipmonitor.github.io/wiki/Home]]</th>
     </tr>
-  </thead>
+  </tbody>
 </table>
