@@ -43,5 +43,5 @@ books.md#professional-development)
 * [Update](%5BCOMMUNITY%5D-Themes)
 
 ###Mapping
-You are currently here :point_down:         
-[![Flow](https://hyipworld.github.io/images/github/doc/hyipworld.png)](https://github.com/hyip/info/wiki/maps#by-mapping-diagram)    
+You are currently here [[:point_down:|https://tophyipmonitor.wordpress.com/hyip-world/mapping/map_route_7/#main]]         
+[![Flow](https://tophyipmonitor.files.wordpress.com/2015/10/map_route_7.png)](https://github.com/hyip/info/wiki/maps#by-mapping-diagram)
