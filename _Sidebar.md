@@ -44,4 +44,4 @@ books.md#professional-development)
 
 ###Mapping
 You are currently here [[:point_down:|https://tophyipmonitor.wordpress.com/hyip-world/mapping/map_route_3/#main]]         
-[![Flow](https://tophyipmonitor.files.wordpress.com/2015/10/map_route_3.png)](https://github.com/hyip/info/wiki/maps#by-mapping-diagram)
+[![Flow](https://tophyipmonitor.files.wordpress.com/2015/10/map_route_3.png)](https://github.com/hyipworld/hyipworld.github.io/wiki#mapping)
