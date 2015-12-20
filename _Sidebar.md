@@ -36,7 +36,7 @@ We are **the Organization** under:
 books.md#professional-development)
 * [Forked Application List](%5BHOW-TO%5D-Installation)
 * [Awesome Sources](https://github.com/jnv/lists)
-* [integrations](https://github.com/integrations)
+* [Integrations](https://github.com/integrations)
 
 ### Our Team
 * [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
